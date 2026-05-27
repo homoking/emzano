@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>امضانو | ثبت‌نام</title>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- فونت -->
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;800&display=swap"
+        rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Vazirmatn', 'ui-sans-serif', 'system-ui'] },
+                    colors: { brand: { teal: '#1fb18a', dark: '#0d4f44' } },
+                    boxShadow: {
+                        'soft': '0 10px 30px -10px rgba(0,0,0,.35)'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="font-sans text-gray-100 bg-[#0d1e1e] min-h-screen">
+    <!-- پس‌زمینه -->
+    <div class="fixed inset-0 -z-10">
+        <div class="absolute inset-0 bg-gradient-to-b from-slate-900 via-teal-900/40 to-slate-900"></div>
+        <div class="absolute inset-0 opacity-[0.15]"
+            style="background-image: radial-gradient(600px 300px at 80% 30%, #23c7a6 0%, transparent 60%), radial-gradient(500px 260px at 20% 70%, #60ffe0 0%, transparent 60%);">
+        </div>
+    </div>
+
+    <!-- محتوای اصلی -->
+    <main class="max-w-xl mx-auto px-4">
+        <section class="mt-16 md:mt-24">
+            <div class="rounded-2xl bg-white/10 backdrop-blur-xl border border-white/10 shadow-soft p-6 sm:p-8">
+                <h1 class="text-center text-2xl sm:text-3xl font-extrabold text-white">ثبت‌نام</h1>
+                <p class="text-center text-gray-300 mt-2">اطلاعات  خود را وارد کنید</p>
+
+                <!-- ورودی شماره با پیشوند -->
+                <form class="mt-8 space-y-6" action="#" method="post">
+                    <label class="block">
+                        <span class="sr-only">نام</span>
+                        <div class="flex items-stretch gap-2">
+                           
+                            <input type="text" id="signupFirstName" inputmode="" placeholder="نام"
+                                class="flex-1 rounded-xl bg-white/10 border border-white/10 focus:border-emerald-400/60 focus:ring-2 focus:ring-emerald-400/30 outline-none px-3 sm:px-4 h-12 placeholder:text-gray-400"
+                                required />
+                        </div>
+                    </label>
+                    <label class="block">
+                        <span class="sr-only"> نام خانوادگی</span>
+                        <div class="flex items-stretch gap-2">
+                         
+                            <input type="text" id="signupLastName" inputmode="" placeholder="نام خانوادگی"
+                                class="flex-1 rounded-xl bg-white/10 border border-white/10 focus:border-emerald-400/60 focus:ring-2 focus:ring-emerald-400/30 outline-none px-3 sm:px-4 h-12 placeholder:text-gray-400"
+                                required />
+                        </div>
+                    </label>
+                    <label class="block">
+                        <span class="sr-only">شماره موبایل</span>
+                        <div class="flex items-stretch gap-2">
+                         
+                            <input type="tel" id="signupPhone" inputmode="numeric" pattern="09[0-9]{9}" placeholder="09123456789"
+                                class="flex-1 rounded-xl bg-white/10 border border-white/10 focus:border-emerald-400/60 focus:ring-2 focus:ring-emerald-400/30 outline-none px-3 sm:px-4 h-12 placeholder:text-gray-400"
+                                required />
+                        </div>
+                    </label>
+
+                    <!-- رمز عبور -->
+                    <label class="block">
+                        <span class="sr-only">رمز عبور</span>
+                        <input type="password" id="signupPassword" placeholder="رمز عبور (حداقل ۸ کاراکتر)" minlength="8"
+                            class="w-full rounded-xl bg-white/10 border border-white/10 focus:border-emerald-400/60 focus:ring-2 focus:ring-emerald-400/30 outline-none px-3 sm:px-4 h-12 placeholder:text-gray-400"
+                            required />
+                    </label>
+
+                    <!-- قوانین -->
+                    <label class="flex items-start gap-2 text-sm text-gray-200">
+                        <input type="checkbox"
+                            class="mt-1 h-4 w-4 rounded border-white/20 bg-white/10 focus:ring-emerald-400" required>
+                        <span>با ورود به امضانو <a href="#"
+                                class="underline decoration-emerald-400/60 hover:text-white">شرایط و قوانین</a> را
+                            می‌پذیرم.</span>
+                    </label>
+
+                    <button type="submit"
+                        class="w-full h-12 rounded-xl bg-emerald-500 hover:bg-emerald-600 active:scale-[.99] transition font-bold">
+                        ادامه
+                    </button>
+
+                    <p class="text-center text-sm text-gray-300">
+                        حساب دارید؟ <a href="login.html"
+                            class="text-emerald-300 hover:text-white underline decoration-emerald-400/60">وارد شوید</a>
+                    </p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- اسکریپت اتصال به بک‌اند -->
+    <script>
+        const API_BASE = '';
+        const TOKEN_KEY = 'emzano_token';
+        function setToken(t){ localStorage.setItem(TOKEN_KEY, t); }
+
+        const form = document.querySelector('form');
+        form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const first_name = document.getElementById('signupFirstName').value.trim();
+        const last_name = document.getElementById('signupLastName').value.trim();
+        const raw = document.getElementById('signupPhone').value.trim();
+        const phone = raw.startsWith('0') ? raw : '0' + raw;
+        const password = document.getElementById('signupPassword').value;
+
+        try {
+            const res = await fetch(API_BASE + '/auth/signup', {
+            method: 'POST',
+            headers: {'Content-Type': 'application/json'},
+            body: JSON.stringify({ first_name, last_name, phone, password })
+            });
+            if (!res.ok) {
+            const msg = (await res.json()).detail || 'ثبت‌نام ناموفق بود';
+            alert(msg);
+            return;
+            }
+
+            alert('ثبت‌نام با موفقیت انجام شد. حالا وارد شوید.');
+            window.location.href = 'login.html';
+        } catch (err) {
+            console.error(err);
+            alert('خطا در ارتباط با سرور');
+        }
+        });
+
+    </script>
+</body>
+
+</html>

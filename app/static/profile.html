@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>امضانو | پروفایل</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- فونت -->
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Vazirmatn','ui-sans-serif','system-ui'] },
+          colors: {
+            brand: { dark:'#1f3c3f', deep:'#203c3f', teal:'#1fb18a' },
+            sidebar:'#223c3f'
+          },
+          boxShadow: { soft:'0 12px 30px -14px rgba(0,0,0,.35)' }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="font-sans bg-[#f6f7f7] text-gray-800">
+
+  <!-- ====== سایدبار دسکتاپ ====== -->
+  <aside class="hidden lg:block fixed top-0 right-0 h-screen w-[310px] bg-sidebar text-white">
+    <div class="h-16 flex items-center justify-start px-6">
+      <a class="text-3xl font-extrabold flex items-center gap-2" href="landing.html">
+        <span class="inline-grid place-items-center w-10 h-10 rounded-lg bg-emerald-500">و</span>
+        امضانو
+      </a>
+    </div>
+    <nav class="mt-6 px-6 space-y-3 text-[15px]">
+      <a class="block hover:bg-white/5 rounded-lg py-3 px-3" href="signpage1.html">امضای قرارداد جدید</a>
+      <a class="block hover:bg-white/5 rounded-lg py-3 px-3" href="signpage5.html">کارتابل قراردادها</a>
+      <a class="block hover:bg-white/5 rounded-lg py-3 px-3" href="profile.html">پروفایل</a>
+      <a class="block hover:bg-white/5 rounded-lg py-3 px-3" href="login.html" id="logoutBtn">خروج</a>
+    </nav>
+  </aside>
+
+  <!-- ====== کنترل منوی موبایل  ====== -->
+  <input id="menuToggle" type="checkbox" class="peer hidden" />
+
+  <!-- ====== نوار بالا ====== -->
+  <header class="fixed top-0 left-0 right-0 lg:right-[310px] h-16 bg-white border-b border-gray-200 z-30">
+    <div class="h-full px-4 md:px-6 flex items-center justify-between">
+      <!-- دکمه همبرگری  -->
+      <label for="menuToggle" class="lg:hidden inline-flex flex-col justify-center gap-1.5 w-10 h-10 rounded-md border border-gray-300 active:scale-95 transition cursor-pointer" aria-label="باز/بستن منو">
+        <span class="mx-auto w-5 h-0.5 bg-gray-700"></span>
+        <span class="mx-auto w-5 h-0.5 bg-gray-700"></span>
+        <span class="mx-auto w-5 h-0.5 bg-gray-700"></span>
+      </label>
+
+      <div class="text-base md:text-lg font-bold">پنل کاربری</div>
+
+      <div class="text-sm md:text-base bg-gray-800 text-white rounded-full px-3 py-1.5 shadow" id="userNameDisplay">نام کاربر</div>
+    </div>
+  </header>
+
+  <!-- ====== منوی همبرگری موبایل  ====== -->
+  <div class="lg:hidden fixed inset-0 z-20 pointer-events-none">
+    <!-- لایه تیره -->
+    <label for="menuToggle" class="absolute inset-0 bg-black/40 opacity-0 peer-checked:opacity-100 transition-opacity pointer-events-none peer-checked:pointer-events-auto"></label>
+
+    <!-- پنل -->
+    <aside class="absolute top-0 right-0 h-full w-[85%] max-w-[320px] bg-sidebar text-white translate-x-full peer-checked:translate-x-0 transition-transform duration-300 pointer-events-auto">
+      <div class="h-16 flex items-center justify-between px-4 border-b border-white/10">
+        <a class="text-2xl font-extrabold flex items-center gap-2" href="landing.html">
+          <span class="inline-grid place-items-center w-9 h-9 rounded-lg bg-emerald-500">و</span>
+          امضانو
+        </a>
+        <label for="menuToggle" class="w-9 h-9 grid place-items-center rounded-md bg-white/10 hover:bg-white/15 border border-white/15 cursor-pointer">×</label>
+      </div>
+
+      <nav class="p-4 space-y-2 text-[15px]">
+        <a class="block bg-white/0 hover:bg-white/5 rounded-lg py-3 px-3" href="signpage1.html">امضای قرارداد جدید</a>
+        <a class="block hover:bg-white/5 rounded-lg py-3 px-3" href="signpage5.html">کارتابل قراردادها</a>
+        <a class="block hover:bg-white/5 rounded-lg py-3 px-3" href="profile.html">پروفایل</a>
+        <hr class="border-white/10 my-2" />
+        <a class="block hover:bg-white/5 rounded-lg py-3 px-3" href="login.html" id="mobileLogoutBtn">خروج</a>
+      </nav>
+    </aside>
+  </div>
+
+  <!-- ====== محتوای اصلی ====== -->
+  <main class="pt-20 lg:mr-[310px]">
+    <div class="max-w-[980px] mx-auto px-4 md:px-6">
+
+      <!-- عنوان و مسیر -->
+      <div class="flex items-center justify-between py-6">
+        <h1 class="text-xl md:text-2xl font-extrabold text-gray-800">پروفایل</h1>
+        <div class="text-xs md:text-sm text-gray-500">مسیر: پنل کاربری / <span class="text-gray-700">پروفایل</span></div>
+      </div>
+
+      <!-- کارت پروفایل -->
+      <section class="bg-white rounded-2xl shadow-soft border border-gray-100 overflow-hidden">
+        <!-- هدر کارت -->
+        <div class="bg-brand-dark min-h-[160px] md:h-[180px] grid place-items-center text-white">
+          <div class="flex flex-col items-center -mb-8">
+            <div class="w-24 h-24 md:w-28 md:h-28 rounded-full border-4 border-white/30 grid place-items-center bg-white/10">
+              <div class="w-12 h-12 md:w-14 md:h-14 rounded-full bg-white/30"></div>
+            </div>
+            <div class="mt-5 text-center">
+              <div class="text-lg md:text-2xl font-extrabold" id="profileDisplayName">—</div>
+              <div class="mt-1 text-white/80">کاربر</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- بدنه کارت -->
+        <div class="p-4 sm:p-6 md:p-7 space-y-4">
+          <div class="rounded-xl bg-gray-50 border border-gray-200">
+            <div class="relative">
+              <div class="absolute top-1/2 -translate-y-1/2 right-2 bg-white border border-gray-200 text-gray-700 rounded-lg px-3 py-1.5">نام:</div>
+              <div class="pl-3 pr-24 md:pr-28 py-3 md:py-4 text-gray-700" id="profileName">—</div>
+            </div>
+          </div>
+
+          <div class="rounded-xl bg-gray-50 border border-gray-200">
+            <div class="relative">
+              <div class="absolute top-1/2 -translate-y-1/2 right-2 bg-white border border-gray-200 text-gray-700 rounded-lg px-3 py-1.5">نام خانوادگی:</div>
+              <div class="pl-3 pr-36 md:pr-40 py-3 md:py-4 text-gray-700" id="profileLastName">—</div>
+            </div>
+          </div>
+
+          <div class="rounded-xl bg-gray-50 border border-gray-200">
+            <div class="relative">
+              <div class="absolute top-1/2 -translate-y-1/2 right-2 bg-white border border-gray-200 text-gray-700 rounded-lg px-3 py-1.5">شماره همراه:</div>
+              <div class="pl-3 pr-36 md:pr-40 py-3 md:py-4 text-gray-700" id="profilePhone">—</div>
+            </div>
+          </div>
+
+          <div class="rounded-xl bg-gray-50 border border-gray-200">
+            <div class="relative">
+              <div class="absolute top-1/2 -translate-y-1/2 right-2 bg-white border border-gray-200 text-gray-700 rounded-lg px-3 py-1.5">ایمیل:</div>
+              <div class="pl-3 pr-24 md:pr-28 py-3 md:py-4 text-gray-700" id="profileEmail">—</div>
+            </div>
+          </div>
+
+          <div class="rounded-xl bg-gray-50 border border-gray-200">
+            <div class="relative">
+              <div class="absolute top-1/2 -translate-y-1/2 right-2 bg-white border border-gray-200 text-gray-700 rounded-lg px-3 py-1.5">تاریخ عضویت:</div>
+              <div class="pl-3 pr-32 md:pr-36 py-3 md:py-4 text-gray-700" id="profileCreated">—</div>
+            </div>
+          </div>
+
+          <!-- فرم ویرایش اطلاعات پروفایل -->
+          <div class="mt-6 bg-white rounded-2xl border border-gray-200">
+            <div class="p-4 sm:p-5 md:p-6">
+              <h3 class="text-lg md:text-xl font-extrabold text-brand-deep mb-4">ویرایش اطلاعات پروفایل</h3>
+              <div class="grid gap-4 md:grid-cols-2">
+                <input type="text" id="editFirstName" placeholder="نام"
+                      class="w-full h-11 rounded-lg border border-gray-300 bg-gray-50 px-4 outline-none focus:ring-2 focus:ring-emerald-400/30 focus:border-emerald-400/60" />
+
+                <input type="text" id="editLastName" placeholder="نام خانوادگی"
+                      class="w-full h-11 rounded-lg border border-gray-300 bg-gray-50 px-4 outline-none focus:ring-2 focus:ring-emerald-400/30 focus:border-emerald-400/60" />
+
+                <input type="text" id="editPhone" placeholder="شماره همراه (مثال: 09123456789)"
+                      class="w-full h-11 rounded-lg border border-gray-300 bg-gray-50 px-4 outline-none focus:ring-2 focus:ring-emerald-400/30 focus:border-emerald-400/60 md:col-span-1" />
+
+                <input type="email" id="editEmail" placeholder="ایمیل"
+                      class="w-full h-11 rounded-lg border border-gray-300 bg-gray-50 px-4 outline-none focus:ring-2 focus:ring-emerald-400/30 focus:border-emerald-400/60 md:col-span-1" />
+              </div>
+
+              <div class="mt-4 flex flex-col sm:flex-row gap-3">
+                <button id="saveProfileBtn"
+                        class="flex-1 h-11 rounded-xl bg-brand-dark hover:bg-[#183033] text-white font-bold transition">
+                  ذخیره تغییرات
+                </button>
+              </div>
+            </div>
+          </div>
+
+
+          <!-- تغییر رمز عبور -->
+          <div class="mt-6 bg-white rounded-2xl border border-gray-200">
+            <div class="p-4 sm:p-5 md:p-6">
+              <h3 class="text-lg md:text-xl font-extrabold text-brand-deep mb-4">تغییر رمز عبور</h3>
+              <div class="space-y-4">
+                <input type="password" id="newPassword" placeholder="رمز عبور جدید"
+                       class="w-full h-11 rounded-lg border border-gray-300 bg-gray-50 px-4 outline-none focus:ring-2 focus:ring-emerald-400/30 focus:border-emerald-400/60" />
+                <input type="password" id="newPasswordRepeat" placeholder="تکرار رمز عبور جدید"
+                       class="w-full h-11 rounded-lg border border-gray-300 bg-gray-50 px-4 outline-none focus:ring-2 focus:ring-emerald-400/30 focus:border-emerald-400/60" />
+                <button id="changePasswordBtn" class="w-full h-12 rounded-xl bg-brand-dark hover:bg-[#183033] text-white font-bold transition">تغییر رمز عبور</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <div class="h-10"></div>
+    </div>
+  </main>
+
+  <!-- اسکریپت اتصال به بک‌اند -->
+  <script>
+    const TOKEN_KEY = 'emzano_token';
+    function getToken(){ return localStorage.getItem(TOKEN_KEY); }
+    function clearToken(){ localStorage.removeItem(TOKEN_KEY); }
+
+    async function apiFetch(path, options = {}) {
+      const token = getToken();
+      const headers = {
+        ...(options.headers || {})
+      };
+      if (token) headers['Authorization'] = 'Bearer ' + token;
+
+      return fetch(path, {
+        ...options,
+        headers
+      });
+    }
+
+
+
+    // اگر توکن نداریم برگرد به لاگین
+    if (!getToken()) {
+      window.location.href = 'login.html';
+    }
+
+    // پر کردن اطلاعات پروفایل
+    (async () => {
+      try {
+        const res = await apiFetch('/me');
+        if (!res.ok) {
+          window.location.href = 'login.html';
+          return;
+        }
+        const user = await res.json();
+
+        // نمایش فقط‌خواندنی
+        document.getElementById('profileName').textContent = user.first_name || '—';
+        document.getElementById('profileLastName').textContent = user.last_name || '—';
+        document.getElementById('profilePhone').textContent = user.phone || '—';
+        document.getElementById('profileEmail').textContent = user.email || '—';
+        document.getElementById('profileCreated').textContent =
+          user.created_at ? new Date(user.created_at).toLocaleDateString('fa-IR') : '—';
+        document.getElementById('profileDisplayName').textContent =
+          user.first_name ? `${user.first_name} ${user.last_name || ''}` : user.phone;
+        document.getElementById('userNameDisplay').textContent =
+          user.first_name ? `${user.first_name} ${user.last_name || ''}` : user.phone;
+
+        // مقداردهی به inputها
+        const fnInput = document.getElementById('editFirstName');
+        const lnInput = document.getElementById('editLastName');
+        const phoneInput = document.getElementById('editPhone');
+        const emailInput = document.getElementById('editEmail');
+
+        if (fnInput) fnInput.value = user.first_name || '';
+        if (lnInput) lnInput.value = user.last_name || '';
+        if (phoneInput) phoneInput.value = user.phone || '';
+        if (emailInput) emailInput.value = user.email || '';
+      } catch (e) {
+        console.error(e);
+        window.location.href = 'login.html';
+      }
+    })();
+
+
+    // ذخیره تغییرات پروفایل
+    const saveBtn = document.getElementById('saveProfileBtn');
+    if (saveBtn) {
+      saveBtn.addEventListener('click', async () => {
+        const first_name = document.getElementById('editFirstName').value.trim();
+        const last_name = document.getElementById('editLastName').value.trim();
+        const phone = document.getElementById('editPhone').value.trim();
+        const email = document.getElementById('editEmail').value.trim();
+
+        // ولیدیشن خیلی ساده
+        const phoneRegex = /^09\d{9}$/;
+        if (phone && !phoneRegex.test(phone)) {
+          alert('شماره موبایل باید با 09 شروع شود و 11 رقم باشد.');
+          return;
+        }
+
+        // بدنه درخواست؛ فقط فیلدهایی که واقعاً کاربر وارد کرده را می‌فرستیم
+        const payload = {};
+        if (first_name) payload.first_name = first_name;
+        if (last_name) payload.last_name = last_name;
+        if (phone) payload.phone = phone;
+        if (email) payload.email = email;
+
+        try {
+          const res = await apiFetch('/me', {
+            method: 'PUT',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload),
+          });
+
+          if (!res.ok) {
+            const data = await res.json().catch(() => ({}));
+            alert(data.detail || 'خطا در ذخیره تغییرات پروفایل');
+            return;
+          }
+
+          const updated = await res.json();
+
+          // سینک با نمایش بالای صفحه
+          document.getElementById('profileName').textContent = updated.first_name || '—';
+          document.getElementById('profileLastName').textContent = updated.last_name || '—';
+          document.getElementById('profilePhone').textContent = updated.phone || '—';
+          document.getElementById('profileEmail').textContent = updated.email || '—';
+          document.getElementById('profileDisplayName').textContent =
+            updated.first_name ? `${updated.first_name} ${updated.last_name || ''}` : updated.phone;
+          document.getElementById('userNameDisplay').textContent =
+            updated.first_name ? `${updated.first_name} ${updated.last_name || ''}` : updated.phone;
+
+          alert('تغییرات پروفایل با موفقیت ذخیره شد.');
+        } catch (err) {
+          console.error(err);
+          alert('خطای غیرمنتظره در ارتباط با سرور');
+        }
+      });
+    }
+
+
+
+    // تغییر رمز عبور
+    document.getElementById('changePasswordBtn').addEventListener('click', async () => {
+      const pass1 = document.getElementById('newPassword').value;
+      const pass2 = document.getElementById('newPasswordRepeat').value;
+      if (pass1 !== pass2) {
+        alert('رمزها یکسان نیستند');
+        return;
+      }
+      if (pass1.length < 8) {
+        alert('رمز باید حداقل ۸ کاراکتر باشد');
+        return;
+      }
+      const oldPassword = prompt('لطفاً رمز فعلی را وارد کنید:');
+      if (!oldPassword) return;
+
+      const res = await apiFetch('/me/password', {
+        method: 'PUT',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({ old_password: oldPassword, new_password: pass1 })
+      });
+      if (!res.ok) {
+        const data = await res.json();
+        alert(data.detail || 'خطا در تغییر رمز');
+        return;
+      }
+      alert('رمز عبور با موفقیت تغییر کرد');
+      document.getElementById('newPassword').value = '';
+      document.getElementById('newPasswordRepeat').value = '';
+    });
+
+    // خروج
+    document.getElementById('logoutBtn').addEventListener('click', (e) => {
+      e.preventDefault();
+      clearToken();
+      window.location.href = 'login.html';
+    });
+
+    document.getElementById('mobileLogoutBtn').addEventListener('click', (e) => {
+      e.preventDefault();
+      clearToken();
+      window.location.href = 'login.html';
+    });
+  </script>
+</body>
+</html>

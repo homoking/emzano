@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="fa" dir="rtl" class="overflow-x-hidden">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>امضانو | کارتابل قراردادها</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Vazirmatn', 'ui-sans-serif', 'system-ui'] },
+          colors: { brand: { teal: '#1fb18a', dark: '#234B4B' } },
+          boxShadow: { soft: '0 1px 3px rgba(0,0,0,.06), 0 1px 2px rgba(0,0,0,.04)' }
+        }
+      }
+    }
+  </script>
+  <style>
+    ._shadow-inset {
+      box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .06)
+    }
+
+    ._cap {
+      letter-spacing: .2px
+    }
+
+    .truncate-mid {
+      direction: ltr;
+      unicode-bidi: plaintext
+    }
+  </style>
+</head>
+
+<body class="font-sans bg-white text-gray-800 overflow-x-hidden">
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-gray-200 text-gray-800">
+    <div class="max-w-[1050px] mx-auto px-4 py-3 flex items-center justify-between">
+      <a class="flex items-center gap-2 text-2xl font-extrabold text-emerald-700" href="landing.html">
+        <span class="inline-grid place-items-center w-9 h-9 rounded-lg bg-emerald-700 text-white">و</span>
+        امضانو
+      </a>
+
+      <!-- دسکتاپ ناوبری -->
+      <nav class="hidden md:flex items-center gap-6 text-gray-700">
+        <a href="profile.html" class="hover:text-emerald-700 transition-colors">پروفایل</a>
+        <a href="signpage5.html" class="hover:text-emerald-700 transition-colors">کارتابل</a>
+        <a href="landing.html#guide" class="hover:text-emerald-700 transition-colors">راهنمای استفاده</a>
+        <a href="raviyeGazaee.html" class="hover:text-emerald-700 transition-colors">امضا الکترونیک در قانون و رویه قضایی</a>
+        <a href="about-us.html" class="hover:text-emerald-700 transition-colors">درباره ما</a>
+      </nav>
+
+      <!-- دکمه‌های راست -->
+      <div class="hidden md:flex items-center gap-3">
+        <a href="login.html"
+          data-auth-btn="desktop"
+          class="inline-flex items-center gap-2 rounded-xl bg-gray-900 text-white px-4 py-2 text-sm hover:bg-black transition-colors">
+          👤 ثبت‌نام / ورود
+        </a>
+      </div>
+
+      <!-- موبایل -->
+      <button id="menuBtn"
+        class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg border border-gray-300 hover:bg-gray-100"
+        aria-label="menu">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- موبایل منو -->
+    <div id="mobileMenu" class="md:hidden hidden border-t border-gray-200">
+      <div class="max-w-[1050px] mx-auto px-4 py-3 grid gap-2 text-gray-700">
+        <a class="py-2 hover:text-emerald-700" href="signpage5.html">کارتابل</a>
+        <a class="py-2 hover:text-emerald-700" href="#">تراکنش‌ها</a>
+        <a class="py-2 hover:text-emerald-700" href="#">قراردادها</a>
+        <a class="py-2 hover:text-emerald-700" href="landing.html#guide">راهنما</a>
+        <a class="py-2 hover:text-emerald-700" href="landing.html#pricing">قیمت‌ها</a>
+        <a class="py-2 hover:text-rose-600" href="login.html" data-auth-btn="mobile">👤 ثبت‌نام / ورود</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- TOGGLER -->
+  <div class="relative">
+    <!-- سوییچ منو -->
+    <input id="nav" type="checkbox" class="peer hidden" />
+    <!-- اوورلی موبایل -->
+    <label for="nav" class="fixed inset-0 bg-black/30 z-[90] hidden peer-checked:block md:hidden"></label>
+
+    <!-- LAYOUT: سایدبار چپ (دسکتاپ) / محتوا راست -->
+    <div class="flex flex-row-reverse min-h-[calc(100vh-56px)] overflow-x-hidden">
+
+      <!-- MAIN (راست) -->
+      <main class="flex-1 overflow-x-hidden">
+        <div class="max-w-[1180px] mx-auto px-4 py-6">
+          <!-- عنوان + بردکرامب -->
+          <div class="flex items-center justify-between gap-3">
+            <h1 class="text-[20px] md:text-[22px] font-extrabold text-gray-800 _cap">کارتابل قراردادها</h1>
+            <div class="hidden sm:block text-sm text-gray-500">
+              <span class="text-gray-600">مسیر:</span>
+              <span class="mx-1">کاربری</span>
+              <span class="mx-1 text-gray-400">/</span>
+              <span class="mx-1">کارتابل</span>
+              <span class="mx-1 text-gray-400">/</span>
+              <span class="mx-1 font-medium text-gray-700">کارتابل قراردادها</span>
+            </div>
+          </div>
+
+          <!-- سرچ‌بار -->
+          <div class="mt-4">
+            <div class="relative">
+              <input id="searchInput"
+                class="w-full rounded-lg border border-gray-300 ps-12 pe-4 py-[10px] text-[15px] focus:outline-none focus:ring-2 focus:ring-brand-teal placeholder:text-gray-400"
+                placeholder="جستجو بر اساس عنوان قرارداد یا کد پیگیری" />
+              <svg class="absolute right-4 top-1/2 -translate-y-1/2 w-5 h-5 text-gray-500" viewBox="0 0 20 20"
+                fill="currentColor">
+                <path fill-rule="evenodd"
+                  d="M12.9 14.32a8 8 0 111.414-1.414l3.387 3.387a1 1 0 01-1.414 1.414l-3.387-3.387zM14 8a6 6 0 11-12 0 6 6 0 0112 0z"
+                  clip-rule="evenodd" />
+              </svg>
+            </div>
+          </div>
+
+          <!-- کارت جدول -->
+          <div class="mt-4 rounded-xl bg-[#f6f7f8] _shadow-inset overflow-x-hidden">
+            <!-- نوار راهنما -->
+            <div class="px-4 md:px-6 py-3 border-b border-gray-200 flex items-center justify-between">
+              <div class="text-sm text-gray-600" id="searchResultText">نمایش تمام قراردادها</div>
+              <div class="hidden md:block text-xs text-gray-400">مسیر: کاربری / کارتابل / کارتابل قراردادها</div>
+            </div>
+
+            <!-- DESKTOP: هدر جدول -->
+            <div class="hidden md:grid w-full items-center text-sm font-semibold text-gray-700 bg-white border-y border-gray-200
+                        [grid-template-columns:220px_160px_180px_160px_140px_160px_120px]">
+              <div class="py-3 px-4">عنوان سند</div>
+              <div class="py-3 px-4">دسته‌بندی</div>
+              <div class="py-3 px-4">کد پیگیری</div>
+              <div class="py-3 px-4">ثبت توسط</div>
+              <div class="py-3 px-4">وضعیت</div>
+              <div class="py-3 px-4">تاریخ بارگذاری</div>
+              <div class="py-3 px-4 text-center">عملیات</div>
+            </div>
+
+            <!-- DESKTOP: ردیف‌ها -->
+            <div class="hidden md:block bg-white" id="contractsTable">
+              <div class="divide-y divide-gray-200" id="contractsList">
+                <!-- ردیف‌ها توسط JS پر می‌شوند -->
+              </div>
+            </div>
+
+            <!-- MOBILE/TABLET: نمایش کارت‌ها -->
+            <div class="md:hidden divide-y divide-gray-200 bg-white" id="mobileContractsList">
+              <!-- کارت‌ها توسط JS پر می‌شوند -->
+            </div>
+
+            <!-- صفحه‌بندی -->
+            <div class="bg-white px-4 py-6">
+              <div class="flex items-center justify-center gap-3">
+                <button id="prevPage"
+                  class="px-4 py-2 rounded-full border border-gray-300 text-gray-700 hover:bg-gray-50">قبلی</button>
+                <span id="currentPage" class="w-9 h-9 grid place-items-center rounded-full bg-gray-800 text-white text-sm">1</span>
+                <button id="nextPage"
+                  class="px-4 py-2 rounded-full border border-gray-300 text-gray-700 hover:bg-gray-50">بعدی</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <!-- SIDEBAR -->
+      <aside class="fixed z-[100] top-[56px] bottom-0 right-0 w-[320px] bg-brand-dark text-white pt-6 px-6
+               transform translate-x-full transition-transform duration-300
+               peer-checked:translate-x-0 md:translate-x-0 md:static md:right-auto md:top-auto md:bottom-auto md:w-[320px]
+               overflow-y-auto">
+
+        <!-- هدر سایدبار موبایل -->
+        <div class="md:hidden">
+          <!-- لوگو -->
+          <div class="flex items-center justify-start gap-3 mb-5">
+            <span
+              class="inline-grid place-items-center w-10 h-10 rounded-lg bg-white text-brand-dark text-xl font-black">و</span>
+            <span class="text-2xl font-extrabold">امضانو</span>
+          </div>
+          <!-- پروفایل کوتاه + بستن -->
+          <div class="flex items-center justify-between mb-4">
+            <div class="flex items-center gap-2 bg-white/10 rounded-full ps-3 pe-2 py-1">
+              <span class="text-sm" id="mobileUserName">سلام کاربر</span>
+              <span class="w-8 h-8 grid place-items-center rounded-full bg-white/20">👤</span>
+            </div>
+            <label for="nav" class="cursor-pointer p-2 rounded-lg hover:bg-white/10">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M18.3 5.71L12 12l6.3 6.29-1.41 1.42L10.59 13.4 4.29 19.71 2.88 18.3 9.17 12 2.88 5.71 4.29 4.29 10.59 10.6l6.3-6.31z" />
+              </svg>
+            </label>
+          </div>
+          <hr class="border-white/10 mb-4">
+        </div>
+
+        <!-- لوگوی دسکتاپ -->
+        <div class="hidden md:flex items-center justify-start gap-3 mb-8">
+          <span
+            class="inline-grid place-items-center w-10 h-10 rounded-lg bg-white text-brand-dark text-xl font-black">و</span>
+          <span class="text-3xl font-extrabold">امضانو</span>
+        </div>
+
+        <!-- منو کامل -->
+        <nav class="space-y-2">
+          <a class="flex items-center justify-between w-full px-4 py-3 rounded-xl hover:bg-white/10 transition"
+            href="signpage1.html">
+            <span class="text-sm">امضای قرارداد جدید</span><span class="text-xl">✍️</span>
+          </a>
+          <a class="flex items-center justify-between w-full px-4 py-3 rounded-xl bg-white/10" href="signpage5.html">
+            <span class="text-sm">کارتابل قراردادها</span><span class="text-xl">📄</span>
+          </a>
+
+          <a class="flex items-center justify-between w-full px-4 py-3 rounded-xl hover:bg-white/10 transition"
+            href="profile.html">
+            <span class="text-sm">پروفایل</span><span class="text-xl">👤</span>
+          </a>
+          <a class="flex items-center justify-between w-full px-4 py-3 rounded-xl hover:bg-red-500/20 transition"
+            href="login.html" id="sidebarLogout">
+            <span class="text-sm">خروج</span><span class="text-xl">🚪</span>
+          </a>
+        </nav>
+
+        <!-- CTA های مخصوص موبایل -->
+        <div class="md:hidden mt-6 space-y-2">
+          <button class="w-full px-4 py-2 rounded-lg bg-white text-brand-dark font-semibold" onclick="window.location.href='signpage1.html'">ایجاد قرارداد جدید</button>
+          <button class="w-full px-4 py-2 rounded-lg border border-white/30" onclick="window.location.href='landing.html#guide'">راهنمای استفاده</button>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <!-- اسکریپت اتصال به بک‌اند -->
+  <script>
+    const TOKEN_KEY = 'emzano_token';
+    const CONTRACT_KEY = 'emzano_contract_id';
+
+    
+
+    // مدیریت منوی موبایل
+    document.getElementById('menuBtn').addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+
+    // خروج
+    document.getElementById('sidebarLogout').addEventListener('click', (e) => {
+      e.preventDefault();
+      localStorage.removeItem(TOKEN_KEY);
+      localStorage.removeItem(CONTRACT_KEY);
+      localStorage.removeItem('emzano_parties');
+      window.location.href = 'login.html';
+    });
+
+    // بارگذاری قراردادها
+    async function loadContracts() {
+      const token = localStorage.getItem(TOKEN_KEY);
+      if (!token) {
+        window.location.href = 'login.html';
+        return;
+      }
+
+      try {
+        const headers = { 'Authorization': 'Bearer ' + token };
+
+        // دو درخواست موازی: مال خودم + دعوت‌شده‌ها
+        const [ownedRes, invitedRes] = await Promise.all([
+          fetch('/contracts', { headers }),
+          fetch('/contracts/invited', { headers })
+        ]);
+
+        if (!ownedRes.ok && ownedRes.status !== 404) {
+          throw new Error('خطا در دریافت قراردادهای من');
+        }
+        if (!invitedRes.ok && invitedRes.status !== 404) {
+          throw new Error('خطا در دریافت دعوت‌ها');
+        }
+
+        const ownedContracts = ownedRes.ok ? await ownedRes.json() : [];
+        const invitedContracts = invitedRes.ok ? await invitedRes.json() : [];
+
+        // اضافه کردن نوع برای تشخیص در UI
+        const normalizedOwned = ownedContracts.map(c => ({
+          ...c,
+          kind: 'owned'
+        }));
+
+        const normalizedInvited = invitedContracts.map(c => ({
+          ...c,
+          kind: 'invited'
+          // تو InvitedContractOut از قبل party_id، my_identity_verified، my_signed داری
+        }));
+
+        const all = [...normalizedOwned, ...normalizedInvited];
+
+        displayContracts(all);
+      } catch (err) {
+        console.error('Error loading contracts:', err);
+        alert(err.message || 'خطا در دریافت قراردادها');
+      }
+    }
+
+
+    // نمایش قراردادها
+    function displayContracts(contracts) {
+      const desktopList = document.getElementById('contractsList');
+      const mobileList  = document.getElementById('mobileContractsList');
+
+      if (!desktopList || !mobileList) {
+        console.error('contractsList یا mobileContractsList در DOM پیدا نشد.');
+        return;
+      }
+
+      // خالی کردن محتوا
+      desktopList.innerHTML = '';
+      mobileList.innerHTML  = '';
+
+      // اگر چیزی نیست
+      if (!contracts.length) {
+        const emptyHtml = '<div class="p-4 text-center text-gray-500">هیچ قراردادی یافت نشد</div>';
+        desktopList.innerHTML = emptyHtml;
+        mobileList.innerHTML  = emptyHtml;
+        return;
+      }
+
+      contracts.forEach(contract => {
+        const isInvited = contract.kind === 'invited';
+        const roleLabel = isInvited ? 'طرف قرارداد' : 'ایجادکننده';
+
+        let actionLabel;
+        let actionHandler;
+
+        if (isInvited) {
+          if (contract.my_signed) {
+            // طرف قرارداد امضای خودش را انجام داده → فقط مشاهده جزئیات/وضعیت
+            actionLabel   = 'مشاهده جزئیات';
+            actionHandler = `viewContractDetails('${contract.id}')`;
+          } else {
+            // هنوز امضا نکرده → باید بره به فلوی امضا
+            actionLabel   = 'امضا / ادامه فرآیند';
+            actionHandler = `continueSigning('${contract.id}','${contract.party_id}')`;
+          }
+        } else {
+          // صاحب قرارداد
+          actionLabel   = 'جزئیات و دانلود';
+          actionHandler = `viewContractDetails('${contract.id}')`;
+        }
+
+        // --- دسکتاپ: هر ردیف به‌صورت div (نه tr) ---
+        const row = document.createElement('div');
+        row.className =
+          'grid items-center text-sm text-gray-700 hover:bg-gray-50/60 ' +
+          '[grid-template-columns:220px_160px_180px_160px_140px_160px_120px] border-b border-gray-100';
+
+        row.innerHTML = `
+          <div class="py-3 px-4">
+            <div class="text-xs text-slate-500 mb-1">${roleLabel}</div>
+            <div class="text-sm font-bold text-slate-800">${contract.title}</div>
+          </div>
+          <div class="py-3 px-4 text-xs text-slate-500">${contract.category || '—'}</div>
+          <div class="py-3 px-4 text-xs text-slate-500 truncate-mid">${contract.tracking_code || '—'}</div>
+          <div class="py-3 px-4 text-xs text-slate-500">${contract.owner_name || '—'}</div>
+          <div class="py-3 px-4 text-xs">${getStatusBadge(contract.status)}</div>
+          <div class="py-3 px-4 text-xs text-slate-500">${formatDate(contract.created_at)}</div>
+          <div class="py-3 px-4 text-center">
+            <button
+              class="text-xs px-3 py-1.5 rounded-md bg-brand-teal text-white hover:bg-emerald-700 transition"
+              onclick="${actionHandler}">
+              ${actionLabel}
+            </button>
+          </div>
+        `;
+        desktopList.appendChild(row);
+
+        // --- موبایل: کارت ---
+        const card = document.createElement('div');
+        card.className = 'rounded-2xl border border-gray-100 bg-white p-4 flex flex-col gap-2';
+        card.innerHTML = `
+          <div class="flex justify-between items-center">
+            <span class="text-[11px] px-2 py-0.5 rounded-full ${
+              isInvited ? 'bg-amber-50 text-amber-700' : 'bg-sky-50 text-sky-700'
+            }">
+              ${roleLabel}
+            </span>
+            <span class="text-[11px] text-slate-500">${formatDate(contract.created_at)}</span>
+          </div>
+          <div class="mt-1">
+            <div class="flex items-center justify-between gap-2">
+              <p class="text-sm font-bold text-slate-800">${contract.title}</p>
+              ${getStatusBadge(contract.status)}
+            </div>
+            <p class="text-[11px] text-slate-500 mt-1">${contract.category || '—'}</p>
+          </div>
+          <div class="mt-3 flex gap-2">
+            <button
+              class="flex-1 text-xs px-3 py-2 rounded-md bg-brand-teal text-white hover:bg-emerald-700 transition"
+              onclick="${actionHandler}">
+              ${actionLabel}
+            </button>
+          </div>
+        `;
+        mobileList.appendChild(card);
+      });
+    }
+
+
+
+    // توابع کمکی
+    function getStatusText(status) {
+      switch (status) {
+        case 'uploaded': return 'فایل آپلود شده';
+        case 'pending_parties': return 'در انتظار ثبت طرفین';
+        case 'pending_identity': return 'در انتظار احراز هویت';
+        case 'signing': return 'در انتظار امضای طرفین';
+        case 'signed_by_all': return 'امضا شده توسط همه';
+        case 'completed': return 'تکمیل شده';
+        default: return '—';
+      }
+    }
+
+    function getStatusColor(status) {
+      switch (status) {
+        case 'uploaded':
+        case 'pending_parties':
+        case 'pending_identity':
+        case 'signing':
+          return 'text-amber-600';
+        case 'signed_by_all':
+        case 'completed':
+          return 'text-emerald-600';
+        default:
+          return 'text-gray-600';
+      }
+    }
+
+
+    function getStatusBadge(status) {
+      let text = getStatusText(status);
+      let color = getStatusColor(status);
+
+      return `
+        <span class="inline-flex items-center px-2 py-1 rounded-full text-[11px] font-medium ${color} bg-gray-100">
+          ${text}
+        </span>
+      `;
+    }
+
+
+    function formatDate(dateString) {
+      if (!dateString) return '—';
+      return new Date(dateString).toLocaleDateString('fa-IR');
+    }
+
+    function viewContractDetails(contractId) {
+      // ذخیره contract_id برای صفحه جزئیات
+      localStorage.setItem(CONTRACT_KEY, contractId);
+      window.location.href = 'joziat.html';
+    }
+
+    function continueSigning(contractId, partyId) {
+      localStorage.setItem(CONTRACT_KEY, contractId);
+      localStorage.setItem('emzano_party_id', partyId);
+      window.location.href = 'signpage3.html';
+    }
+
+
+    // جستجو
+    document.getElementById('searchInput').addEventListener('input', function(e) {
+      const searchTerm = e.target.value.toLowerCase();
+      // در اینجا می‌توانید جستجوی سمت کلاینت یا درخواست به API انجام دهید
+      document.getElementById('searchResultText').textContent = 
+        searchTerm ? `نتایج جستجو برای: "${searchTerm}"` : 'نمایش تمام قراردادها';
+    });
+
+    // بارگذاری اولیه
+    document.addEventListener('DOMContentLoaded', loadContracts);
+
+    
+  </script>
+</body>
+
+</html>

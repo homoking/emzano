@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>امضانو | احراز هویت طرفین قرارداد</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+  <!-- Persian Date & Persian Datepicker (باباخانی) -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/persian-datepicker@1.2.0/dist/css/persian-datepicker.min.css" />
+
+  <script src="https://cdn.jsdelivr.net/npm/persian-date@1.1.0/dist/persian-date.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/persian-datepicker@1.2.0/dist/js/persian-datepicker.min.js"></script>
+
+  <script>
+    $(function () {
+      $("#myDate").persianDatepicker({
+        format: "YYYY/MM/DD",
+        initialValue: false,
+        autoClose: true,
+        calendarType: "persian",
+        persianLocale: "fa",
+        observer: true,
+        toolbox: {
+          calendarSwitch: {
+            enabled: false
+          }
+        }
+      });
+    });
+  </script>
+
+  <!-- فونت -->
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Vazirmatn', 'ui-sans-serif', 'system-ui'] },
+          colors: { brand: { teal: '#1fb18a', dark: '#0f766e' } }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="font-sans bg-gray-50 text-gray-800">
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-gray-200 text-gray-800">
+    <div class="max-w-[1050px] mx-auto px-4 py-3 flex items-center justify-between">
+      <a class="flex items-center gap-2 text-2xl font-extrabold text-emerald-700" href="landing.html">
+        <span class="inline-grid place-items-center w-9 h-9 rounded-lg bg-emerald-700 text-white">و</span>
+        امضانو
+      </a>
+
+      <!-- دسکتاپ ناوبری -->
+      <nav class="hidden md:flex items-center gap-6 text-gray-700">
+        <a href="profile.html" class="hover:text-emerald-700 transition-colors">پروفایل</a>
+        <a href="signpage5.html" class="hover:text-emerald-700 transition-colors">کارتابل</a>
+        <a href="landing.html#guide" class="hover:text-emerald-700 transition-colors">راهنمای استفاده</a>
+        <a href="raviyeGazaee.html" class="hover:text-emerald-700 transition-colors">امضا الکترونیک در قانون و رویه قضایی</a>
+        <a href="about-us.html" class="hover:text-emerald-700 transition-colors">درباره ما</a>
+      </nav>
+
+      <!-- دکمه‌های راست -->
+      <div class="hidden md:flex items-center gap-3">
+        <a href="login.html"
+          data-auth-btn="desktop"
+          class="inline-flex items-center gap-2 rounded-xl bg-gray-900 text-white px-4 py-2 text-sm hover:bg-black transition-colors">
+          👤 ثبت‌نام / ورود
+        </a>
+      </div>
+
+      <!-- موبایل -->
+      <button id="menuBtn"
+        class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg border border-gray-300 hover:bg-gray-100"
+        aria-label="menu">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- موبایل منو -->
+    <div id="mobileMenu" class="md:hidden hidden border-t border-gray-200">
+      <div class="max-w-[1050px] mx-auto px-4 py-3 grid gap-2 text-gray-700">
+        <a class="py-2 hover:text-emerald-700" href="signpage5.html">کارتابل</a>
+        <a class="py-2 hover:text-emerald-700" href="#">تراکنش‌ها</a>
+        <a class="py-2 hover:text-emerald-700" href="#">قراردادها</a>
+        <a class="py-2 hover:text-emerald-700" href="landing.html#guide">راهنما</a>
+        <a class="py-2 hover:text-emerald-700" href="landing.html#pricing">قیمت‌ها</a>
+        <a class="py-2 hover:text-rose-600" href="login.html" data-auth-btn="mobile">👤 ثبت‌نام / ورود</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="px-4">
+    <div class="max-w-[1050px] mx-auto">
+      <!-- تیتر -->
+      <h1 class="text-center text-[26px] sm:text-[28px] leading-[1.2] font-extrabold text-gray-900 mt-6 mb-5">
+        فرآیند امضای الکترونیکی
+      </h1>
+
+      <!-- استپر (مرحله ۳ فعال) -->
+      <section class="relative mb-8 max-w-[980px] mx-auto">
+        <!-- خط خاکستری -->
+        <div class="absolute top-1/2 right-0 w-full h-[2px] bg-gray-300 -translate-y-1/2"></div>
+
+        <div class="relative z-10 grid grid-cols-5 gap-2 sm:gap-4 text-center">
+          <!-- 1 -->
+          <div class="flex flex-col items-center">
+            <div class="flex items-center justify-center w-10 h-10 rounded-full bg-emerald-700 text-white font-bold">۱
+            </div>
+            <span class="mt-2 text-[13px] font-medium text-emerald-700">آپلود فایل PDF</span>
+          </div>
+          <!-- 2 -->
+          <div class="flex flex-col items-center">
+            <div class="flex items-center justify-center w-10 h-10 rounded-full bg-emerald-700 text-white font-bold">۲
+            </div>
+            <span class="mt-2 text-[13px] font-medium text-emerald-700">اطلاعات طرفین</span>
+          </div>
+          <!-- 3 فعال -->
+          <div class="flex flex-col items-center">
+            <div class="flex items-center justify-center w-10 h-10 rounded-full bg-emerald-700 text-white font-bold">۳
+            </div>
+            <span class="mt-2 text-[13px] font-medium text-emerald-700">احراز هویت</span>
+          </div>
+          <!-- 4 -->
+          <div class="flex flex-col items-center">
+            <div
+              class="flex items-center justify-center w-10 h-10 rounded-full border-2 border-gray-300 text-gray-500 font-bold bg-white">
+              ۴</div>
+            <span class="mt-2 text-[13px] text-gray-500">درج امضا</span>
+          </div>
+          <!-- 5 -->
+          <div class="flex flex-col items-center">
+            <div
+              class="flex items-center justify-center w-10 h-10 rounded-full border-2 border-gray-300 text-gray-500 font-bold bg-white">
+              ۵</div>
+            <span class="mt-2 text-[13px] text-gray-500">دریافت پیامک</span>
+          </div>
+        </div>
+
+        <!-- خط سبز تا وسط مرحله ۳ -->
+        <div class="absolute top-1/2 right-0 h-[2px] bg-emerald-700 w-[60%] -translate-y-1/2"></div>
+      </section>
+
+      <!-- باکس‌های اطلاعات بالای فرم -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-[12px] mb-[18px]">
+        <div class="rounded-[12px] border border-emerald-200 bg-white px-[16px] py-[12px] text-[14px]">
+          <span class="text-gray-500">نام پذیرنده:</span>
+          <span class="mx-1 font-bold text-gray-800">امضانو</span>
+        </div>
+        <div class="rounded-[12px] border border-emerald-200 bg-white px-[16px] py-[12px] text-[14px]">
+          <span class="text-gray-500">عنوان قرارداد:</span>
+          <span class="mx-1 font-bold text-gray-800" id="contractTitleDisplay"></span>
+        </div>
+        <div class="rounded-[12px] border border-emerald-200 bg-white px-[16px] py-[12px] text-[14px]">
+          <span class="text-gray-500">ثبت شده توسط:</span>
+          <span class="mx-1 font-bold text-gray-800" id="contractOwnerDisplay"></span>
+        </div>
+        <div class="rounded-[12px] border border-emerald-200 bg-white px-[16px] py-[12px] text-[14px]">
+          <span class="text-gray-500">تاریخ ثبت:</span>
+          <span class="mx-1 font-bold text-gray-800" id="contractDateDisplay"></span>
+        </div>
+      </div>
+
+      <!-- دکمه راهنما -->
+      <div class="flex items-center gap-2 mb-[12px]">
+        <button
+          class="px-[14px] py-[8px] rounded-[10px] bg-rose-100 text-rose-700 text-[13px] font-semibold border border-rose-200 leading-none">
+          راهنما
+        </button>
+      </div>
+
+      <!-- کارت فرم -->
+      <section class="rounded-[14px] border border-gray-200 bg-white px-[18px] py-[18px] sm:px-[22px] sm:py-[22px]">
+        <h2 class="text-[18px] sm:text-[20px] font-extrabold mb-[12px] text-gray-900 text-center sm:text-right">
+          اطلاعات خود را جهت احراز هویت وارد نمایید.
+        </h2>
+
+        <!-- هشدار قرمز -->
+        <div class="rounded-[10px] bg-rose-100 text-rose-800 text-[13px] p-[10px] mb-[18px] border border-rose-200">
+          این اطلاعات از سامانه ثبت احوال استعلام خواهند شد و لازم است دقیقاً مطابق کارت ملی/شناسنامه شما باشند.
+        </div>
+
+        <!-- فرم دو ستونه -->
+        <form class="grid grid-cols-1 md:grid-cols-2 gap-x-[18px] gap-y-[14px]">
+          <!-- نام -->
+          <div>
+            <label class="block mb-[6px] text-[13px] font-medium">نام <span class="text-rose-600">*</span></label>
+            <input type="text" name="first_name"
+              class="w-full h-[44px] rounded-[12px] border border-gray-300 px-[12px] text-[14px] focus:border-emerald-600 focus:ring-emerald-600 outline-none"
+              placeholder="نام را وارد نمایید" />
+          </div>
+
+          <!-- نام خانوادگی -->
+          <div>
+            <label class="block mb-[6px] text-[13px] font-medium">نام خانوادگی <span
+                class="text-rose-600">*</span></label>
+            <input type="text" name="last_name"
+              class="w-full h-[44px] rounded-[12px] border border-gray-300 px-[12px] text-[14px] focus:border-emerald-600 focus:ring-emerald-600 outline-none"
+              placeholder="نام خانوادگی را وارد نمایید" />
+          </div>
+
+          <!-- نام پدر -->
+          <div>
+            <label class="block mb-[6px] text-[13px] font-medium">نام پدر <span class="text-rose-600">*</span></label>
+            <input type="text" name="father_name"
+              class="w-full h-[44px] rounded-[12px] border border-gray-300 px-[12px] text-[14px] focus:border-emerald-600 focus:ring-emerald-600 outline-none"
+              placeholder="نام پدر را وارد نمایید" />
+          </div>
+
+          <!-- کد ملی -->
+          <div>
+            <label class="block mb-[6px] text-[13px] font-medium">کد ملی <span class="text-rose-600">*</span></label>
+            <input inputmode="numeric" name="national_id"
+              class="w-full h-[44px] rounded-[12px] border border-gray-300 px-[12px] text-[14px] focus:border-emerald-600 focus:ring-emerald-600 outline-none"
+              placeholder="کد ملی را وارد نمایید" />
+          </div>
+
+          <!-- تاریخ تولد -->
+          <div>
+            <label class="block mb-[6px] text-[13px] font-medium">تاریخ تولد <span
+                class="text-rose-600">*</span></label>
+            <input
+              type="text"
+              id="myDate"
+              name="birth_date"
+              class="w-full h-[44px] rounded-[12px] border border-gray-300 px-[12px] text-[14px] focus:border-emerald-600 focus:ring-emerald-600 outline-none"
+              placeholder="تاریخ تولد"
+              autocomplete="off"
+            />
+          </div>
+
+
+          <!-- تلفن همراه -->
+          <div>
+            <label class="block mb-[6px] text-[13px] font-medium">تلفن همراه <span
+                class="text-rose-600">*</span></label>
+            <div class="flex gap-[8px]">
+              <select name="country_code"
+                class="w-[88px] h-[44px] rounded-[12px] border border-gray-300 px-[8px] text-[14px] focus:border-emerald-600 focus:ring-emerald-600 outline-none">
+                <option value="IR">+98</option>
+                <option value="AE">+971</option>
+                <option value="IQ">+964</option>
+              </select>
+              <input inputmode="tel" name="phone"
+                class="flex-1 h-[44px] rounded-[12px] border border-gray-300 px-[12px] text-[14px] focus:border-emerald-600 focus:ring-emerald-600 outline-none"
+                placeholder="0912*******" />
+            </div>
+          </div>
+
+          <!-- دکمه تایید -->
+          <div class="md:col-span-2 mt-[6px]">
+            <button type="button" id="submitIdentityBtn"
+              class="w-full sm:w-auto px-[22px] h-[44px] rounded-[12px] bg-emerald-700 hover:bg-emerald-800 text-white text-[14px] font-bold shadow-sm">
+              تایید اطلاعات
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <div class="h-10"></div>
+    </div>
+  </main>
+
+  <footer class="border-t bg-white">
+    <div class="max-w-[1050px] mx-auto px-4 py-6 text-sm text-gray-500 text-center">
+      © امضانو — همه حقوق محفوظ است.
+    </div>
+  </footer>
+
+  <!-- اسکریپت اتصال به بک‌اند -->
+  <script>
+    const TOKEN_KEY = 'emzano_token';
+    const CONTRACT_KEY = 'emzano_contract_id';
+    const PARTIES_KEY = 'emzano_parties';
+
+    // مدیریت منوی موبایل
+    document.getElementById('menuBtn').addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+
+    async function fillContractHeader() {
+      const token = localStorage.getItem(TOKEN_KEY);
+      const contractId = localStorage.getItem(CONTRACT_KEY);
+      if (!token || !contractId) {
+        window.location.href = 'login.html';
+        return;
+      }
+
+      const res = await fetch(`/contracts/${contractId}`, {
+        headers: { 'Authorization': 'Bearer ' + token }
+      });
+      if (!res.ok) return;
+      const c = await res.json();
+
+      document.getElementById('contractTitleDisplay').textContent = c.title || '—';
+      document.getElementById('contractOwnerDisplay').textContent = c.owner_name || '—';
+      document.getElementById('contractDateDisplay').textContent =
+        c.created_at ? new Date(c.created_at).toLocaleDateString('fa-IR') : '—';
+    }
+
+    async function submitIdentity() {
+      const token = localStorage.getItem(TOKEN_KEY);
+      const contractId = localStorage.getItem(CONTRACT_KEY);
+      const partyIdFromInvite = localStorage.getItem('emzano_party_id');
+      let partyId = null;
+
+      if (!token || !contractId) {
+        window.location.href = 'login.html';
+        return;
+      }
+
+      if (partyIdFromInvite) {
+        // مسیر طرف دعوت‌شده
+        partyId = parseInt(partyIdFromInvite, 10);
+      } else {
+        // مسیر قدیمی (مالک که از signpage2 آمده و Parties در localStorage دارد)
+        const parties = JSON.parse(localStorage.getItem(PARTIES_KEY) || '[]');
+        if (!parties.length) {
+          alert('اطلاعات طرف قرارداد در دسترس نیست');
+          window.location.href = 'signpage2.html';
+          return;
+        }
+        partyId = parties[0].id;
+      }
+      const form = document.querySelector('form');
+      const rawNationalId = form.querySelector('input[name="national_id"]').value.trim();
+      // فقط عدد، بدون فاصله و کاراکتر اضافه
+      const nationalId = rawNationalId.replace(/\D/g, '');
+
+      const rawPhone = form.querySelector('input[name="phone"]').value.trim();
+      // فقط رقم‌ها
+      let phoneDigits = rawPhone.replace(/\D/g, '');
+      // اگر با 0 شروع نشد، خودمون اضافه کنیم (مثل صفحه ثبت‌نام)
+      if (phoneDigits && !phoneDigits.startsWith('0')) {
+        phoneDigits = '0' + phoneDigits;
+      }
+
+      const birthDate = form.querySelector('input[name="birth_date"]').value; // از input[type=date] => YYYY-MM-DD
+
+      const data = {
+        first_name: form.querySelector('input[name="first_name"]').value.trim(),
+        last_name: form.querySelector('input[name="last_name"]').value.trim(),
+        father_name: form.querySelector('input[name="father_name"]').value.trim(),
+        national_id: nationalId,
+        birth_date: birthDate,
+        phone: phoneDigits,
+        country_code: form.querySelector('select[name="country_code"]').value
+      };
+
+
+      // اعتبارسنجی ساده
+      if (!data.first_name || !data.last_name || !data.father_name ||
+          !data.national_id || !data.birth_date || !data.phone) {
+        alert('لطفاً تمام فیلدهای ضروری را پر کنید');
+        return;
+      }
+
+      if (data.national_id.length !== 10) {
+        alert('کد ملی باید دقیقاً ۱۰ رقم باشد');
+        return;
+      }
+
+      if (!/^09\d{9}$/.test(data.phone)) {
+        alert('شماره موبایل را به صورت ۱۱ رقمی و با ۰۹ وارد کنید');
+        return;
+      }
+
+
+      const res = await fetch(`/contracts/${contractId}/identity/check?party_id=${partyId}`, {
+        method: 'POST',
+        headers: {
+          'Authorization': 'Bearer ' + token,
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify(data)
+      });
+
+      if (!res.ok) {
+        const body = await res.json().catch(() => ({}));
+        alert(body.detail || 'احراز هویت ناموفق بود');
+        return;
+      }
+
+      alert('احراز هویت با موفقیت انجام شد');
+      window.location.href = 'signpage4.html';
+    }
+
+    document.getElementById('submitIdentityBtn').addEventListener('click', (e) => {
+      e.preventDefault();
+      submitIdentity();
+    });
+
+    // پر کردن اطلاعات قرارداد (اختیاری)
+    document.addEventListener('DOMContentLoaded', () => {
+      fillContractHeader();
+    });
+  </script>
+</body>
+
+</html>

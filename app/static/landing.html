@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>امضانو — صفحه اول</title>
+
+  <!-- Tailwind (CDN) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- فونت فارسی -->
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: Vazirmatn, system-ui, -apple-system, Segoe UI, Roboto, "Noto Sans Arabic", Arial, sans-serif
+    }
+
+    summary::-webkit-details-marker {
+      display: none
+    }
+
+    summary::after {
+      content: "▾";
+      margin-right: .5rem;
+      transition: transform .2s
+    }
+
+    details[open] summary::after {
+      transform: rotate(180deg)
+    }
+
+    .svg-fit {
+      width: 100%;
+      height: auto;
+      display: block
+    }
+  </style>
+</head>
+
+<body class="bg-[#456f74] text-white">
+
+  <!-- ناوبری -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-gray-200 text-gray-800">
+    <div class="max-w-[1050px] mx-auto px-4 py-3 flex items-center justify-between">
+      <a class="flex items-center gap-2 text-2xl font-extrabold text-emerald-700" href="landing.html">
+        <span class="inline-grid place-items-center w-9 h-9 rounded-lg bg-emerald-700 text-white">و</span>
+        امضانو
+      </a>
+
+      <!-- دسکتاپ ناوبری -->
+      <nav class="hidden md:flex items-center gap-6 text-gray-700">
+        <a href="profile.html" class="hover:text-emerald-700 transition-colors">پروفایل</a>
+        <a href="signpage5.html" class="hover:text-emerald-700 transition-colors">کارتابل</a>
+        <a href="landing.html#guide" class="hover:text-emerald-700 transition-colors">راهنمای استفاده</a>
+        <a href="raviyeGazaee.html" class="hover:text-emerald-700 transition-colors">امضا الکترونیک در قانون و رویه قضایی</a>
+        <a href="about-us.html" class="hover:text-emerald-700 transition-colors">درباره ما</a>
+      </nav>
+
+      <!-- دکمه‌های راست -->
+      <div class="hidden md:flex items-center gap-3">
+        <a href="login.html"
+          data-auth-btn="desktop"
+          class="inline-flex items-center gap-2 rounded-xl bg-gray-900 text-white px-4 py-2 text-sm hover:bg-black transition-colors">
+          👤 ثبت‌نام / ورود
+        </a>
+      </div>
+
+      <!-- موبایل -->
+      <button id="menuBtn"
+        class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg border border-gray-300 hover:bg-gray-100"
+        aria-label="menu">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- موبایل منو -->
+    <div id="mobileMenu" class="md:hidden hidden border-t border-gray-200">
+      <div class="max-w-[1050px] mx-auto px-4 py-3 grid gap-2 text-gray-700">
+        <a class="py-2 hover:text-emerald-700" href="signpage5.html">کارتابل</a>
+        <a class="py-2 hover:text-emerald-700" href="#">تراکنش‌ها</a>
+        <a class="py-2 hover:text-emerald-700" href="#">قراردادها</a>
+        <a class="py-2 hover:text-emerald-700" href="landing.html#guide">راهنما</a>
+        <a class="py-2 hover:text-emerald-700" href="landing.html#pricing">قیمت‌ها</a>
+        <a class="py-2 hover:text-rose-600" href="login.html" data-auth-btn="mobile">👤 ثبت‌نام / ورود</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- هدر صفحه -->
+  <section class="py-16 bg-white text-gray-800">
+    <div class="max-w-6xl mx-auto px-4 text-center">
+      <h1 class="text-3xl md:text-5xl font-extrabold mb-4">امضانو امضای الکترونیکی ساده، امن و معتبر برای اسناد و
+        قراردادها</h1>
+      <p class="max-w-3xl mx-auto leading-8 text-gray-700">
+        امضای اسناد دیگر زمان‌بر نیست؛ با امضای الکترونیکی و امضای دیجیتال دارای احراز هویت، همه‌چیز برای یک امضای امن و
+        قانونی مهیاست.
+        بدون نیاز به حضور فیزیکی، قراردادها را در هر زمان و هر مکان با امضانو امضا کنید.
+      </p>
+      <div class="mt-6 flex items-center justify-center gap-3">
+        <a href="signpage1.html" class="px-5 py-2.5 rounded-xl bg-emerald-800 text-white hover:bg-emerald-900 hover:shadow-md transition">امضای
+          قرارداد</a>
+        <a class="px-5 py-2.5 rounded-xl border border-gray-300 hover:bg-gray-100 transition-colors">مشاهده خدمات
+          امضانو</a>
+      </div>
+
+      <!-- تصویر هیرو (SVG) -->
+      <div class="mt-10 rounded-2xl border border-gray-200 overflow-hidden">
+        <svg viewBox="0 0 1200 420" class="svg-fit" xmlns="http://www.w3.org/2000/svg"
+          preserveAspectRatio="xMidYMid meet" role="img" aria-label="پیش‌نمایش سامانه امضانو">
+          <defs>
+            <linearGradient id="g1" x1="0" x2="1" y1="0" y2="1">
+              <stop offset="0" stop-color="#34d399" />
+              <stop offset="1" stop-color="#065f46" />
+            </linearGradient>
+            <linearGradient id="g2" x1="0" x2="1" y1="0" y2="0">
+              <stop offset="0" stop-color="#ecfeff" />
+              <stop offset="1" stop-color="#e5f5f1" />
+            </linearGradient>
+            <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+              <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.15" />
+            </filter>
+          </defs>
+          <rect width="1200" height="420" rx="24" fill="url(#g2)" />
+          <g transform="translate(60,50)" filter="url(#shadow)">
+            <rect width="1080" height="320" rx="16" fill="#ffffff" />
+            <rect x="0" y="0" width="1080" height="44" rx="16" fill="#0f766e" />
+            <circle cx="30" cy="22" r="6" fill="#34d399" />
+            <circle cx="54" cy="22" r="6" fill="#f59e0b" />
+            <circle cx="78" cy="22" r="6" fill="#ef4444" />
+            <rect x="32" y="72" width="310" height="220" rx="14" fill="#f8fafc" stroke="#e5e7eb" />
+            <rect x="48" y="94" width="210" height="16" rx="4" fill="#d1fae5" />
+            <rect x="48" y="124" width="250" height="10" rx="4" fill="#e5e7eb" />
+            <rect x="48" y="144" width="220" height="10" rx="4" fill="#e5e7eb" />
+            <rect x="48" y="200" width="180" height="40" rx="10" fill="url(#g1)" />
+            <rect x="380" y="72" width="670" height="220" rx="14" fill="#f0fdf4" stroke="#d1fae5" />
+            <rect x="410" y="100" width="420" height="18" rx="4" fill="#bbf7d0" />
+            <rect x="410" y="132" width="540" height="10" rx="4" fill="#a7f3d0" />
+            <rect x="410" y="150" width="480" height="10" rx="4" fill="#a7f3d0" />
+            <rect x="410" y="168" width="520" height="10" rx="4" fill="#a7f3d0" />
+            <rect x="410" y="210" width="180" height="40" rx="20" fill="#10b981" />
+            <path d="M435 232c18-22 32 14 46-2 10-11 16-24 28-8 7 10 14 10 24-5" fill="none" stroke="#fff"
+              stroke-width="3" stroke-linecap="round" />
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- امضای الکترونیکی چیست؟ -->
+  <section class="py-16" style="background:#456f74;">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-center text-white">
+      <div class="order-2 md:order-1">
+        <h2 class="text-3xl md:text-4xl font-extrabold mb-4">امضای الکترونیکی چیست؟</h2>
+        <p class="leading-8 mb-6">
+          امضای الکترونیکی، روشی ساده برای تأیید هویت یا رضایت در بستر آنلاین است و به هر نوع علامت یا نشانه‌ای گفته
+          می‌شود
+          که توسط شخص و به‌صورت دیجیتال (روی یک سند) ثبت می‌شود.
+        </p>
+        <a
+          class="inline-block px-5 py-2.5 rounded-xl bg-gray-900 text-white hover:bg-black/90 hover:shadow transition-colors">کلیک
+          کنید</a>
+        <ul class="mt-8 space-y-4">
+          <li class="flex items-start gap-2"><span class="text-emerald-300 text-xl">✔</span>
+            <div>
+              <div class="font-bold">کاربرد قانونی و رسمی</div>
+              <div>امضای الکترونیک در قوانین ایران معتبر است و جایگزین امضای دستی محسوب می‌شود.</div>
+            </div>
+          </li>
+          <li class="flex items-start gap-2"><span class="text-emerald-300 text-xl">✔</span>
+            <div>
+              <div class="font-bold">امنیت و احراز هویت</div>
+              <div>با استفاده از رمزنگاری و احراز هویت دو مرحله‌ای، اطلاعات و اسناد شما محفوظ می‌ماند.</div>
+            </div>
+          </li>
+          <li class="flex items-start gap-2"><span class="text-emerald-300 text-xl">✔</span>
+            <div>
+              <div class="font-bold">سریع، ساده، آنلاین</div>
+              <div>بدون نیاز به مراجعه حضوری؛ تنها با چند کلیک، سند خود را از هر جایی امضا کنید.</div>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div class="order-1 md:order-2">
+        <!-- SVG: e-sign -->
+        <div class="rounded-2xl overflow-hidden border border-white/30">
+          <svg viewBox="0 0 640 480" class="svg-fit" xmlns="http://www.w3.org/2000/svg"
+            aria-label="تصویر امضای الکترونیکی">
+            <defs>
+              <linearGradient id="bgA" x1="0" x2="1">
+                <stop offset="0" stop-color="#0ea5e9" />
+                <stop offset="1" stop-color="#22c55e" />
+              </linearGradient>
+            </defs>
+            <rect width="640" height="480" rx="24" fill="#0b3f45" />
+            <g transform="translate(40,40)">
+              <rect width="560" height="400" rx="16" fill="#f8fafc" />
+              <rect x="24" y="24" width="240" height="16" rx="4" fill="#cbd5e1" />
+              <rect x="24" y="56" width="300" height="10" rx="4" fill="#e2e8f0" />
+              <rect x="24" y="76" width="280" height="10" rx="4" fill="#e2e8f0" />
+              <rect x="24" y="180" width="320" height="180" rx="12" fill="#e0f2fe" stroke="#bae6fd" />
+              <rect x="360" y="220" width="176" height="56" rx="28" fill="url(#bgA)" />
+              <path d="M380 250c15-18 30 14 44-4 10-12 18-22 28-6 6 10 14 10 22-6" stroke="#fff" stroke-width="3"
+                fill="none" stroke-linecap="round" />
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- امضای دیجیتال چیست؟ -->
+  <section class="py-16" style="background:#456f74;">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-center text-white">
+      <div>
+        <!-- SVG: digital-sign -->
+        <div class="rounded-2xl overflow-hidden border border-white/30">
+          <svg viewBox="0 0 640 480" class="svg-fit" xmlns="http://www.w3.org/2000/svg"
+            aria-label="تصویر امضای دیجیتال">
+            <defs>
+              <linearGradient id="chip" x1="0" x2="1">
+                <stop offset="0" stop-color="#34d399" />
+                <stop offset="1" stop-color="#0ea5e9" />
+              </linearGradient>
+            </defs>
+            <rect width="640" height="480" rx="24" fill="#0b3f45" />
+            <g transform="translate(40,40)">
+              <rect width="560" height="400" rx="16" fill="#f1f5f9" />
+              <rect x="48" y="70" width="460" height="260" rx="14" fill="#fff" stroke="#e2e8f0" />
+              <rect x="70" y="100" width="280" height="14" rx="4" fill="#d1fae5" />
+              <rect x="70" y="126" width="410" height="10" rx="4" fill="#e2e8f0" />
+              <rect x="70" y="146" width="380" height="10" rx="4" fill="#e2e8f0" />
+              <g transform="translate(330,220)">
+                <rect width="180" height="110" rx="12" fill="url(#chip)" />
+                <rect x="18" y="18" width="144" height="74" rx="8" fill="#0f766e" />
+                <path d="M36 70c18-22 32 14 46-2 10-11 16-24 28-8 7 10 14 10 24-5" fill="none" stroke="#fff"
+                  stroke-width="3" stroke-linecap="round" />
+              </g>
+            </g>
+          </svg>
+        </div>
+      </div>
+      <div>
+        <h2 class="text-3xl md:text-4xl font-extrabold mb-4">امضای دیجیتال چیست؟</h2>
+        <p class="leading-8 mb-6">
+          امضای دیجیتال، شکل پیشرفته‌تری از امضای الکترونیکی است که با پشتوانه قانونی، احراز هویت رسمی و صدور گواهی
+          معتبر انجام می‌شود
+          و برای امضای اسناد با ارزش حقوقی بالا مناسب است.
+        </p>
+        <a
+          class="inline-block px-5 py-2.5 rounded-xl bg-gray-900 text-white hover:bg-black/90 hover:shadow transition-colors">کلیک
+          کنید</a>
+        <ul class="mt-8 space-y-4">
+          <li class="flex items-start gap-2"><span class="text-emerald-300 text-xl">✔</span>
+            <div>
+              <div class="font-bold">دارای گواهی معتبر از نهاد رسمی (مرکز ریشه)</div>
+              <div>صادر شده توسط مرکز صدور گواهی میانی با مجوز رسمی از مرکز ریشه، وابسته به وزارت صمت</div>
+            </div>
+          </li>
+          <li class="flex items-start gap-2"><span class="text-emerald-300 text-xl">✔</span>
+            <div>
+              <div class="font-bold">احراز هویت با روش‌های تأیید شده</div>
+              <div>فرآیند احراز هویت دقیق و قانونی با مطابقت اطلاعات هویتی از مراجع رسمی.</div>
+            </div>
+          </li>
+          <li class="flex items-start gap-2"><span class="text-emerald-300 text-xl">✔</span>
+            <div>
+              <div class="font-bold">مبتنی بر فناوری رمزنگاری و زیرساخت کلید عمومی (PKI)</div>
+              <div>اطمینان از اصالت و تمامیت سند با استفاده از ساختار رمزنگاری کلید عمومی و خصوصی.</div>
+            </div>
+          </li>
+          <li class="flex items-start gap-2"><span class="text-emerald-300 text-xl">✔</span>
+            <div>
+              <div class="font-bold">اعتبار یک‌ساله برای استفاده مکرر در امضای اسناد</div>
+              <div>گواهی دیجیتال به‌مدت یک سال معتبر بوده و در این بازه قابل استفاده روی انواع اسناد است.</div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLM -->
+  <section class="py-16" style="background:#456f74;">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-center text-white">
+      <div class="order-2 md:order-1">
+        <h2 class="text-3xl md:text-4xl font-extrabold mb-4">پنل سازمانی مدیریت قراردادها (CLM) چیست؟</h2>
+        <p class="leading-8 mb-6">
+          پنل سازمانی CLM مدیریت قراردادها، ابزاری حرفه‌ای برای مدیریت متمرکز، امن و یکپارچهٔ قراردادهای سازمانی است.
+          این سامانه به شما کمک می‌کند تا تمام فرآیندهای مربوط به قراردادها یعنی ایجاد، ویرایش، امضا و بایگانی را بصورت
+          دیجیتال و خودکار پیش ببرید.
+        </p>
+        <ul class="space-y-4">
+          <li class="flex items-start gap-2"><span class="text-emerald-300 text-xl">✔</span>
+            <div>
+              <div class="font-bold">بهبود ارتباطات و شفافیت تعاملات</div>
+              <div>همه افراد ذیربط به یک فضای واحد و به‌روز برای بررسی و امضای قراردادها دسترسی دارند.</div>
+            </div>
+          </li>
+          <li class="flex items-start gap-2"><span class="text-emerald-300 text-xl">✔</span>
+            <div>
+              <div class="font-bold">افزایش بهره‌وری در مدیریت قراردادها</div>
+              <div>با حذف فرآیندهای دستی و سنتی، سرعت بررسی، تایید و امضای اسناد چند برابر می‌شود.</div>
+            </div>
+          </li>
+          <li class="flex items-start gap-2"><span class="text-emerald-300 text-xl">✔</span>
+            <div>
+              <div class="font-bold">کاربری آسان، امنیت بالا و یکپارچگی</div>
+              <div>محیط کاربرپسند، امنیت مبتنی بر رمزنگاری و اتصال یکپارچه به امضای الکترونیک امضانو، امکان مدیریت بدون
+                خطا و قابل استناد را فراهم می‌کند.</div>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div class="order-1 md:order-2">
+        <!-- SVG: CLM -->
+        <div class="rounded-2xl overflow-hidden border border-white/30">
+          <svg viewBox="0 0 640 480" class="svg-fit" xmlns="http://www.w3.org/2000/svg" aria-label="پنل سازمانی CLM">
+            <rect width="640" height="480" rx="24" fill="#0b3f45" />
+            <g transform="translate(32,32)">
+              <rect width="576" height="416" rx="16" fill="#ffffff" />
+              <rect x="0" y="0" width="576" height="48" rx="16" fill="#10b981" />
+              <g transform="translate(24,72)">
+                <rect width="160" height="300" rx="12" fill="#f8fafc" stroke="#e5e7eb" />
+                <rect x="184" width="160" height="300" rx="12" fill="#f8fafc" stroke="#e5e7eb" />
+                <rect x="368" width="160" height="300" rx="12" fill="#f8fafc" stroke="#e5e7eb" />
+                <g fill="#e2e8f0">
+                  <rect x="16" y="20" width="128" height="20" rx="6" />
+                  <rect x="16" y="52" width="128" height="20" rx="6" />
+                  <rect x="200" y="20" width="128" height="20" rx="6" />
+                  <rect x="200" y="52" width="128" height="20" rx="6" />
+                  <rect x="384" y="20" width="128" height="20" rx="6" />
+                  <rect x="384" y="52" width="128" height="20" rx="6" />
+                </g>
+              </g>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- چگونه کار می‌کند -->
+  <section class="py-16 bg-white text-gray-800">
+    <div class="max-w-6xl mx-auto px-4 text-center">
+      <h2 class="text-3xl md:text-4xl font-extrabold mb-4">امضای الکترونیک چگونه کار می‌کند؟</h2>
+      <div class="grid md:grid-cols-2 gap-10 items-start mt-6 text-right">
+        <div>
+          <h3 class="text-xl font-extrabold mb-1">مرحله اول – آپلود فایل</h3>
+          <p class="text-gray-600 mb-6">قرارداد یا سند مورد نظر خود را از سیستم یا موبایل انتخاب و در سامانه بارگذاری
+            کنید.</p>
+          <!-- SVG: Steps -->
+          <div class="rounded-2xl overflow-hidden border border-gray-200">
+            <svg viewBox="0 0 640 360" class="svg-fit" xmlns="http://www.w3.org/2000/svg"
+              aria-label="مراحل امضای الکترونیک">
+              <rect width="640" height="360" rx="24" fill="#ffffff" />
+              <g transform="translate(40,40)" fill="none" stroke-width="3" stroke-linecap="round">
+                <circle cx="40" cy="40" r="22" stroke="#10b981" />
+                <path d="M26 40c10-12 18 8 26-2 6-7 10-14 16-5 4 7 8 7 14-3" stroke="#10b981" />
+                <line x1="80" y1="40" x2="520" y2="40" stroke="#e2e8f0" />
+                <circle cx="520" cy="40" r="8" fill="#10b981" stroke="#10b981" />
+                <circle cx="40" cy="140" r="22" stroke="#0ea5e9" />
+                <path d="M26 140h28M40 126v28" stroke="#0ea5e9" />
+                <line x1="80" y1="140" x2="520" y2="140" stroke="#e2e8f0" />
+                <circle cx="520" cy="140" r="8" fill="#0ea5e9" stroke="#0ea5e9" />
+                <circle cx="40" cy="240" r="22" stroke="#f59e0b" />
+                <path d="M26 244h28M26 236h28" stroke="#f59e0b" />
+                <line x1="80" y1="240" x2="520" y2="240" stroke="#e2e8f0" />
+                <circle cx="520" cy="240" r="8" fill="#f59e0b" stroke="#f59e0b" />
+              </g>
+            </svg>
+          </div>
+        </div>
+        <ol class="space-y-4">
+          <li class="flex items-center justify-between p-4 rounded-xl border border-gray-200 bg-rose-50"><span
+              class="font-bold">۱ آپلود فایل</span><span>📤</span></li>
+          <li class="flex items-center justify-between p-4 rounded-xl border-b border-gray-200"><span>۲ افزودن
+              طرفین</span><span>👥</span></li>
+          <li class="flex items-center justify-between p-4 rounded-xl border-b border-gray-200"><span>۳ احراز
+              هویت</span><span>🪪</span></li>
+          <li class="flex items-center justify-between p-4 rounded-xl"><span>۴ امضا</span><span>✍️</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- امضانو؛ تجربه‌ای امن... -->
+  <section id="about" class="py-16 bg-gray-100">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-extrabold text-black text-center mb-6">امضانو؛ تجربه‌ای امن و قانونی در ثبت امضای
+        الکترونیکی</h2>
+      <p class="text-gray-700 leading-8 max-w-5xl mx-auto text-justify">
+        اگر بدنبال راهکاری سریع، ایمن و قانونی برای امضای اسناد و قراردادهای خود هستید، سامانه امضای الکترونیکی امضانو
+        این امکان را برای شما فراهم می‌کند
+        تا فرآیند امضا آنلاین و غیرحضوری و از طریق سایت امضای دیجیتال، بستری امن و معتبر را برای ثبت و مدیریت قرارداد
+        الکترونیکی و سایر اسناد فراهم کرده است.
+        ویژگی‌هایی مانند احراز هویت دو مرحله‌ای، اطلاع‌رسانی لحظه‌ای، رمزنگاری توکن اختصاصی هر قرارداد و امکان امضای
+        آنلاین توسط چندین طرف، از جمله مزایای امضانو است
+        که می‌توانید با خیال راحت، فرآیند امضای آنلاین را انجام دهید. امضانو با رعایت تمامی استانداردهای فنی و قانونی،
+        یک سایت قرارداد الکترونیکی مطمئن است
+        که نحوه ثبت امضا الکترونیکی نیز در آن بسیار ساده است
+      </p>
+    </div>
+  </section>
+
+  <!-- سوالات متداول  -->
+  <section id="faq" class="py-16 bg-white text-gray-800">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl font-extrabold text-center mb-10 text-gray-900">سوالات متداول</h2>
+      <div class="space-y-4">
+        <!-- 1 -->
+        <details class="bg-gray-50 border border-gray-200 rounded-2xl p-4">
+          <summary class="font-semibold cursor-pointer">امضای الکترونیکی و امضای دیجیتال چه تفاوتی دارند؟</summary>
+          <div class="mt-3 leading-8 text-gray-700">امضای دیجیتال با احراز هویت رسمی و گواهی معتبر صادر می‌شود و اعتبار
+            قانونی بالاتری دارد.</div>
+        </details>
+        <!-- 2 -->
+        <details class="bg-gray-50 border border-gray-200 rounded-2xl p-4">
+          <summary class="font-semibold cursor-pointer">آیا امضای الکترونیک اعتبار قانونی دارد؟</summary>
+          <div class="mt-3 space-y-4 leading-8 text-gray-700">
+            <p>بله کاملا قانونی و قابل استناد است. با توجه به قانون تجارت الکترونیکی مصوب سال 1382، تردیـدی دراعتبار
+              امضای الكترونیكی وجود ندارد.</p>
+            <p>یک مزیت برجسته امضای الکترونیک پشتوانه حقوقی آن در کشور است از این رو در ماده 7 قانون تجارت الکترونیکی
+              ایران مصوب سال 1382 اعتبار قانونی امضای الکترونیک این شکل تعریف میشود که: "هرگاه قانون، وجود امضا را لازم
+              بداند، امضای الکترونیک مکفی است."</p>
+            <p>همچنین بند (ی) ماده 2 قانون تجارت الكترونیكی ایران مصوب 1382 …</p>
+            <p>در ادامه، شرایط امضای الکترونیک مطمئن در ماده 10 …</p>
+            <ul class="list-disc pr-6 space-y-1">
+              <li>الف. نسبت به امضاکننده منحصر به فرد باشد.</li>
+              <li>ب. هویت امضاکننده دادهپیام را معلوم نماید.</li>
+              <li>ج. به وسیله امضاکننده و یا تحت اراده انحصاری وی صادر شده باشد.</li>
+              <li>د. به نحوی به یک دادهپیام متصل شود که هر تغییری در آن داده پیام قابل تشخیص و کشف باشد.</li>
+            </ul>
+            <p>مواد 12، 14 و 15 قانون تجارت الکترونیکی … (طبق متن شما)</p>
+          </div>
+        </details>
+        <!-- 3 -->
+        <details class="bg-gray-50 border border-gray-200 rounded-2xl p-4">
+          <summary class="font-semibold cursor-pointer">آیا لازم است از دفاتر اسناد رسمی گواهی الکترونیکی بگیرم؟
+          </summary>
+          <div class="mt-3 leading-8 text-gray-700">خیر، این مورد اجباری نیست… اما <strong>بدون گرفتن گواهی</strong> نیز
+            امضای الکترونیک شما اعتبار کافی را دارد.</div>
+        </details>
+        <!-- 4 -->
+        <details class="bg-gray-50 border border-gray-200 rounded-2xl p-4">
+          <summary class="font-semibold cursor-pointer">امضای الکترونیک چطور کار می‌کند؟</summary>
+          <div class="mt-3 leading-8 text-gray-700">… (طبق متن کامل شما درباره‌ی دو مرحله احراز، ذخیره‌سازی Encrypt و …)
+          </div>
+        </details>
+        <!-- 5 -->
+        <details class="bg-gray-50 border border-gray-200 rounded-2xl p-4">
+          <summary class="font-semibold cursor-pointer">طرفین قرارداد چگونه قرارداد ایجاد شده را امضا می‌کنند؟</summary>
+          <div class="mt-3 leading-8 text-gray-700">… (طبق متن شما: ارسال اعلان، لینک اختصاصی، احراز دو مرحله‌ای، درج
+            امضا)</div>
+        </details>
+        <!-- 6 -->
+        <details class="bg-gray-50 border border-gray-200 rounded-2xl p-4">
+          <summary class="font-semibold cursor-pointer">آیا امضای دیجیتال در همه دستگاه‌ها قابل استفاده است؟</summary>
+          <div class="mt-3 leading-8 text-gray-700">بله، با نصب نرم‌افزار یا اپلیکیشن امضانو، روی موبایل/کامپیوتر/تبلت
+            قابل انجام است.</div>
+        </details>
+        <!-- 7 -->
+        <details class="bg-gray-50 border border-gray-200 rounded-2xl p-4">
+          <summary class="font-semibold cursor-pointer">چگونه از امضا شدن قرارداد توسط تمامی طرفین قرارداد مطلع شوم؟
+          </summary>
+          <div class="mt-3 leading-8 text-gray-700">با تکمیل امضای همهٔ طرفین، پیامک و ایمیل تکمیل ارسال و قرارداد نهایی
+            قابل دریافت می‌شود.</div>
+        </details>
+        <!-- 8 -->
+        <details class="bg-gray-50 border border-gray-200 rounded-2xl p-4">
+          <summary class="font-semibold cursor-pointer">فایل قرارداد باید دارای چه ویژگی‌هایی باشد؟</summary>
+          <div class="mt-3 leading-8 text-gray-700">فرمت PDF و حجم کمتر از ۸ مگابایت.</div>
+        </details>
+        <!-- 9 -->
+        <details class="bg-gray-50 border border-gray-200 rounded-2xl p-4">
+          <summary class="font-semibold cursor-pointer">احراز هویت دو مرحله‌ای چیست؟</summary>
+          <div class="mt-3 leading-8 text-gray-700">مرحله اول صحت کد ملی؛ مرحله دوم تطابق کد ملی و شماره همراه.</div>
+        </details>
+        <!-- 10 -->
+        <details class="bg-gray-50 border border-gray-200 rounded-2xl p-4">
+          <summary class="font-semibold cursor-pointer">آیا قراردادهایی که به امضا می‌رسند برای همیشه در دسترس من خواهند
+            بود؟</summary>
+          <div class="mt-3 leading-8 text-gray-700">بله؛ در آرشیو امضای الکترونیک پنل کاربری شما موجود است.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- فوتر -->
+  <footer class="border-t border-gray-200 py-14 text-white">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-3 gap-10">
+      <div>
+        <h3 class="font-extrabold text-xl mb-3">درباره امضانو</h3>
+        <p class="text-gray-200/90 leading-7">
+          امضای الکترونیک خدمتی نوین در راستای تسهیل امور معاملاتی، قراردادی و هر عمل نیازمند به امضا است…
+        </p>
+      </div>
+      <div>
+        <h3 class="font-extrabold text-xl mb-3">امضانو</h3>
+        <ul class="space-y-2 text-gray-200/90">
+          <li><a href="about-us.html" class="hover:text-white">درباره ما</a></li>
+          <li><a href="landing.html#pricing" class="hover:text-white">قیمت‌ها</a></li>
+          <li><a href="landing.html#faq" class="hover:text-white">سوالات متداول</a></li>
+          <li><a href="raviyeGazaee.html" class="hover:text-white">امضا الکترونیک در قانون</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-extrabold text-xl mb-3">راه‌های ارتباطی</h3>
+        <p class="text-gray-200/90 leading-7">
+          لرستان دانشگاه لرستان<br>09172100681<br>sepideabdollahi82@gmail.com
+        </p>
+      </div>
+    </div>
+
+    <p class="text-center text-white/80 text-sm mt-6">
+      تمامی حقوق مادی و معنوی این وب‌سایت متعلق به امضانو می‌باشد © <span id="year"></span>
+    </p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    
+    // موبایل منو
+    document.getElementById('menuBtn').addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+  </script>
+</body>
+
+</html>

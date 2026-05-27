@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>امضانو | امضا الکترونیک در قانون و رویه قضایی</title>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- فونت -->
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Vazirmatn', 'ui-sans-serif', 'system-ui'] },
+                    colors: {
+                        brand: { teal: '#1fb18a', dark: '#115e59' }
+                    },
+                    boxShadow: {
+                        soft: '0 8px 24px rgba(16, 24, 40, 0.06)'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html,
+        body {
+            overflow-x: hidden;
+        }
+    </style>
+</head>
+
+<body class="font-sans text-gray-800 bg-gray-50 selection:bg-emerald-100 selection:text-emerald-900">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-gray-200 text-gray-800">
+        <div class="max-w-[1050px] mx-auto px-4 py-3 flex items-center justify-between">
+            <a class="flex items-center gap-2 text-2xl font-extrabold text-emerald-700" href="landing.html">
+                <span class="inline-grid place-items-center w-9 h-9 rounded-lg bg-emerald-700 text-white">و</span>
+                امضانو
+            </a>
+
+            <!-- دسکتاپ ناوبری -->
+            <nav class="hidden md:flex items-center gap-6 text-gray-700">
+                <a href="profile.html" class="hover:text-emerald-700 transition-colors">پروفایل</a>
+                <a href="signpage5.html" class="hover:text-emerald-700 transition-colors">کارتابل</a>
+                <a href="landing.html#guide" class="hover:text-emerald-700 transition-colors">راهنمای استفاده</a>
+                <a href="raviyeGazaee.html" class="hover:text-emerald-700 transition-colors">امضا الکترونیک در قانون و رویه قضایی</a>
+                <a href="about-us.html" class="hover:text-emerald-700 transition-colors">درباره ما</a>
+            </nav>
+
+            <!-- دکمه‌های راست -->
+            <div class="hidden md:flex items-center gap-3">
+                <a href="login.html" data-auth-btn="desktop"
+                    class="inline-flex items-center gap-2 rounded-xl bg-gray-900 text-white px-4 py-2 text-sm hover:bg-black transition-colors">
+                    👤 ثبت‌نام / ورود
+                </a>
+            </div>
+
+            <!-- موبایل -->
+            <button id="menuBtn"
+                class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg border border-gray-300 hover:bg-gray-100"
+                aria-label="menu">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24"
+                    stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                        d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+
+        <!-- موبایل منو -->
+        <div id="mobileMenu" class="md:hidden hidden border-t border-gray-200">
+            <div class="max-w-[1050px] mx-auto px-4 py-3 grid gap-2 text-gray-700">
+                <a class="py-2 hover:text-emerald-700" href="signpage5.html">کارتابل</a>
+                <a class="py-2 hover:text-emerald-700" href="#">تراکنش‌ها</a>
+                <a class="py-2 hover:text-emerald-700" href="#">قراردادها</a>
+                <a class="py-2 hover:text-emerald-700" href="landing.html#guide">راهنما</a>
+                <a class="py-2 hover:text-emerald-700" href="landing.html#pricing">قیمت‌ها</a>
+                <a class="py-2 hover:text-rose-600" href="login.html" data-auth-btn="mobile">👤 ثبت‌نام / ورود</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- بخش محتوا -->
+    <section id="law" class="max-w-[1050px] mx-auto px-4 pt-8 pb-6">
+        <div class="bg-white rounded-2xl shadow-soft border border-gray-200 p-6 md:p-10">
+            <h1 class="text-2xl md:text-3xl font-extrabold text-gray-900 text-center">
+                امضا الکترونیک در قانون و رویه قضایی
+            </h1>
+            <div class="mt-3 flex justify-center"><span class="w-24 h-1 rounded-full bg-gray-300"></span></div>
+
+            <div class="mt-8 space-y-6 leading-8 text-gray-700 text-justify">
+                <p>امضای الکترونیکی در قوانین و رویهٔ قضایی ایران به رسمیت شناخته شده است. با توجه به قانون تجارت
+                    الکترونیکی مصوب سال ۱۳۸۲، هیچ تردیدی در اعتبار امضای الکترونیکی وجود ندارد.</p>
+                <p>بنابراین، مزیت برجستهٔ امضای الکترونیکی در کشور این است که اعتبار حقوقی اسناد الکترونیک، مکفی است و
+                    براساس ماده ۷ قانون، امضای الکترونیکی مطمئن به عنوان معتبرترین نوع امضا شناخته می‌شود.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- شرایط امضای مطمئن -->
+    <section class="max-w-[1050px] mx-auto px-4 pb-10">
+        <div class="bg-white rounded-2xl shadow-soft border border-gray-200 p-6 md:p-10">
+            <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 text-center">شرایط امضای الکترونیکی مطمئن</h2>
+            <div class="mt-3 flex justify-center"><span class="w-24 h-1 rounded-full bg-gray-300"></span></div>
+
+            <div class="mt-8 divide-y divide-gray-200 text-gray-700">
+                <div class="py-5 leading-8">الف) امضای الکترونیکی باید منحصراً به امضاکننده منتسب باشد و امنیت فنی لازم
+                    را دارا باشد.</div>
+                <div class="py-5 leading-8">ب) هویت امضاکننده باید به شکل قطعی احراز گردد و ابزار صدور امضا در کنترل وی
+                    باشد.</div>
+                <div class="py-5 leading-8">ج) امضا تحت اراده شخص صاحب صلاحیت صادر گردد و فرایند احراز هویت طی شود.
+                </div>
+                <div class="py-5 leading-8">د) تغییرات در داده‌پیام باید قابل تشخیص باشد و شرایط امنیتی خاص رعایت شود.
+                </div>
+            </div>
+
+            <div class="mt-6 rounded-xl bg-emerald-50 border border-emerald-200 p-5 text-emerald-900 leading-8">
+                بنابراین امضای الکترونیکی امضانو، یک امضای الکترونیکی مطمئن است.
+            </div>
+        </div>
+    </section>
+
+    <!-- چگونه کار می‌کند -->
+    <section class="max-w-[1050px] mx-auto px-4 pb-16">
+        <div class="bg-white rounded-2xl shadow-soft border border-gray-200 p-6 md:p-10">
+            <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 text-center">امضانو چگونه کار می‌کند؟</h2>
+            <div class="mt-3 flex justify-center"><span class="w-24 h-1 rounded-full bg-gray-300"></span></div>
+            <p class="mt-8 leading-8 text-gray-700 text-justify">
+                کارکرد امضانو مشابه فرایند امضا در دفاتر رسمی است با این تفاوت که احراز هویت و صدور امضا به صورت آنلاین،
+                غیرحضوری و امن انجام می‌شود. این فرایند باعث افزایش سرعت و اعتبار حقوقی قراردادها می‌گردد.
+            </p>
+        </div>
+    </section>
+
+    <!-- فوتر سفارشی -->
+    <footer class="border-t border-gray-200 py-14 text-white bg-[#456f74]">
+        <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-3 gap-10">
+            <div>
+                <h3 class="font-extrabold text-xl mb-3">درباره امضانو</h3>
+                <p class="text-gray-200/90 leading-7">
+                    امضای الکترونیک خدمتی نوین در راستای تسهیل امور معاملاتی، قراردادی و هر عمل نیازمند به امضا است…
+                </p>
+            </div>
+            <div>
+                <h3 class="font-extrabold text-xl mb-3">امضانو</h3>
+                <ul class="space-y-2 text-gray-200/90">
+                    <li><a class="hover:text-white" href="about-us.html">درباره ما</a></li>
+                    <li><a class="hover:text-white" href="landing.html#pricing">قیمت‌ها</a></li>
+                    <li><a class="hover:text-white" href="landing.html#faq">سوالات متداول</a></li>
+                    <li><a class="hover:text-white" href="raviyeGazaee.html">امضا الکترونیک در قانون</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="font-extrabold text-xl mb-3">راه‌های ارتباطی</h3>
+                <p class="text-gray-200/90 leading-7">
+                    لرستان، دانشگاه لرستان<br>09172100681<br>sepideabdollahi82@gmail.com
+                </p>
+            </div>
+        </div>
+        <p class="text-center text-white/80 text-sm mt-6">
+            تمامی حقوق مادی و معنوی این وب‌سایت متعلق به امضانو می‌باشد © <span id="year"></span>
+        </p>
+    </footer>
+
+
+    <script>
+        // مدیریت منوی موبایل
+        document.getElementById('menuBtn').addEventListener('click', () => {
+            document.getElementById('mobileMenu').classList.toggle('hidden');
+        });
+
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>

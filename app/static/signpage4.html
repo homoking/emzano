@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>امضانو | درج امضا در صفحات قرارداد</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- فونت -->
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Vazirmatn', 'ui-sans-serif', 'system-ui'] },
+          colors: { brand: { teal: '#1fb18a', dark: '#0f766e' } },
+          boxShadow: { soft: '0 12px 34px rgba(2,8,23,.06)' }
+        }
+      }
+    }
+  </script>
+  <style>
+    html,
+    body {
+      background: #f6faf8
+    }
+  </style>
+</head>
+
+<body class="font-sans text-gray-800">
+
+  <!-- ===== Navbar ===== -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-gray-200 text-gray-800">
+    <div class="max-w-[1050px] mx-auto px-4 py-3 flex items-center justify-between">
+      <a class="flex items-center gap-2 text-2xl font-extrabold text-emerald-700" href="landing.html">
+        <span class="inline-grid place-items-center w-9 h-9 rounded-lg bg-emerald-700 text-white">و</span>
+        امضانو
+      </a>
+
+      <!-- دسکتاپ ناوبری -->
+      <nav class="hidden md:flex items-center gap-6 text-gray-700">
+        <a href="profile.html" class="hover:text-emerald-700 transition-colors">پروفایل</a>
+        <a href="signpage5.html" class="hover:text-emerald-700 transition-colors">کارتابل</a>
+        <a href="landing.html#guide" class="hover:text-emerald-700 transition-colors">راهنمای استفاده</a>
+        <a href="raviyeGazaee.html" class="hover:text-emerald-700 transition-colors">امضا الکترونیک در قانون و رویه قضایی</a>
+        <a href="about-us.html" class="hover:text-emerald-700 transition-colors">درباره ما</a>
+      </nav>
+
+      <!-- دکمه‌های راست -->
+      <div class="hidden md:flex items-center gap-3">
+        <a href="login.html"
+          data-auth-btn="desktop"
+          class="inline-flex items-center gap-2 rounded-xl bg-gray-900 text-white px-4 py-2 text-sm hover:bg-black transition-colors">
+          👤 ثبت‌نام / ورود
+        </a>
+      </div>
+
+      <!-- موبایل -->
+      <button id="menuBtn"
+        class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg border border-gray-300 hover:bg-gray-100"
+        aria-label="menu">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- موبایل منو -->
+    <div id="mobileMenu" class="md:hidden hidden border-t border-gray-200">
+      <div class="max-w-[1050px] mx-auto px-4 py-3 grid gap-2 text-gray-700">
+        <a class="py-2 hover:text-emerald-700" href="signpage5.html">کارتابل</a>
+        <a class="py-2 hover:text-emerald-700" href="#">تراکنش‌ها</a>
+        <a class="py-2 hover:text-emerald-700" href="#">قراردادها</a>
+        <a class="py-2 hover:text-emerald-700" href="landing.html#guide">راهنما</a>
+        <a class="py-2 hover:text-emerald-700" href="landing.html#pricing">قیمت‌ها</a>
+        <a class="py-2 hover:text-rose-600" href="login.html" data-auth-btn="mobile">👤 ثبت‌نام / ورود</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-[1200px] mx-auto px-4 pt-6 pb-28">
+    <!-- استپر (مرحله ۴ فعال) -->
+    <section class="relative mb-8 max-w-[980px] mx-auto">
+      <!-- خط خاکستری -->
+      <div class="absolute top-1/2 right-0 w-full h-[2px] bg-gray-300 -translate-y-1/2"></div>
+
+      <div class="relative z-10 grid grid-cols-5 gap-2 sm:gap-4 text-center">
+        <!-- 1 -->
+        <div class="flex flex-col items-center">
+          <div class="flex items-center justify-center w-10 h-10 rounded-full bg-emerald-700 text-white font-bold">۱
+          </div>
+          <span class="mt-2 text-[13px] font-medium text-emerald-700">آپلود فایل PDF</span>
+        </div>
+        <!-- 2 -->
+        <div class="flex flex-col items-center">
+          <div class="flex items-center justify-center w-10 h-10 rounded-full bg-emerald-700 text-white font-bold">۲
+          </div>
+          <span class="mt-2 text-[13px] font-medium text-emerald-700">اطلاعات طرفین</span>
+        </div>
+        <!-- 3 -->
+        <div class="flex flex-col items-center">
+          <div class="flex items-center justify-center w-10 h-10 rounded-full bg-emerald-700 text-white font-bold">۳
+          </div>
+          <span class="mt-2 text-[13px] font-medium text-emerald-700">احراز هویت</span>
+        </div>
+        <!-- 4 فعال -->
+        <div class="flex flex-col items-center">
+          <div
+            class="flex items-center justify-center w-10 h-10 rounded-full border-2 border-gray-300 text-white font-bold bg-emerald-700">
+            ۴</div>
+          <span class="mt-2 text-[13px] font-medium text-emerald-700">درج امضا</span>
+        </div>
+        <!-- 5 -->
+        <div class="flex flex-col items-center">
+          <div
+            class="flex items-center justify-center w-10 h-10 rounded-full border-2 border-gray-300 text-gray-500 font-bold bg-white">
+            ۵</div>
+          <span class="mt-2 text-[13px] text-gray-500">دریافت پیامک</span>
+        </div>
+      </div>
+
+      <!-- خط سبز تا وسط مرحله فعال -->
+      <div class="absolute top-1/2 right-0 h-[2px] bg-emerald-700 w-[80%] -translate-y-1/2"></div>
+    </section>
+
+    <!-- ===== بدنه: پیش‌نمایش فایل قرارداد و سایدبار ===== -->
+    <section class="grid lg:grid-cols-12 gap-6">
+      <!-- پنل فایل قرارداد -->
+      <div class="lg:col-span-8">
+        
+        <div class="rounded-2xl border bg-white shadow-soft overflow-hidden">
+          <div id="contractPlaceholder" class="aspect-[16/9] grid place-items-center p-8 text-center text-gray-500">
+            <div>
+              <p class="font-bold mb-2">قرارداد برای امضا آماده است</p>
+              <p class="text-[13px]">امضای خود را در سایدبار آپلود کرده و در صفحات مربوطه قرار دهید.</p>
+            </div>
+          </div>
+
+          <img id="contractImage" class="hidden w-full h-auto object-contain bg-black/90"
+            alt="پیش‌نمایش تصویر قرارداد" />
+          <embed id="contractPdf" class="hidden w-full h-[75vh]" type="application/pdf" />
+        </div>
+
+        <div class="mt-4 rounded-2xl bg-white border shadow-soft px-4 py-3 flex items-center justify-between">
+          <p class="text-[13px] text-gray-600">
+            ابتدا امضای خود را بر روی هر صفحه قرارداد قرار دهید، سپس دکمه
+            <span class="font-bold">«ثبت نهایی امضا»</span> را بزنید.
+          </p>
+          <button id="uploadSignatureBtn" class="rounded-xl bg-emerald-600 text-white px-4 py-2 text-[13px] hover:bg-emerald-700">
+            ثبت امضا
+          </button>
+        </div>
+      </div>
+
+      <!-- سایدبار راست -->
+      <aside class="lg:col-span-4 space-y-4">
+        <div class="rounded-2xl border bg-white shadow-soft p-4">
+          <h3 class="mb-3 font-bold text-[15px]">تصویر امضا</h3>
+          <div class="grid gap-3">
+            <div class="rounded-xl border bg-gray-50 aspect-square grid place-items-center overflow-hidden">
+              <img id="signaturePreview" class="hidden w-full h-full object-contain" alt="پیش‌نمایش امضا" />
+              <span id="signaturePlaceholder" class="text-[13px] text-gray-500">هنوز امضایی آپلود نشده</span>
+            </div>
+            <label for="signatureFile"
+              class="cursor-pointer rounded-xl border px-3 py-2 text-[13px] hover:bg-gray-50 text-center">
+              آپلود تصویر امضا
+            </label>
+          </div>
+        </div>
+
+        <div class="rounded-2xl border bg-white shadow-soft p-4">
+          <h3 class="mb-3 font-bold text-[15px]">انتخاب تصویر مهر (اختیاری)</h3>
+          <div class="grid gap-3">
+            <div class="rounded-xl border bg-gray-50 aspect-square grid place-items-center overflow-hidden">
+              <img id="stampPreview" class="hidden w-full h-full object-contain" alt="پیش‌نمایش مهر" />
+              <span id="stampPlaceholder" class="text-[13px] text-gray-500">تصویر مهری انتخاب نشده</span>
+            </div>
+            <label for="stampFile"
+              class="cursor-pointer rounded-xl border px-3 py-2 text-[13px] hover:bg-gray-50 text-center">
+              آپلود تصویر مهر
+            </label>
+          </div>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <!-- ورودی‌های فایل (پنهان) -->
+  <input id="signatureFile" type="file" accept="image/*" class="hidden" />
+  <input id="stampFile" type="file" accept="image/*" class="hidden" />
+
+  <!-- اسکریپت اتصال به بک‌اند -->
+  <script>
+    const TOKEN_KEY = 'emzano_token';
+    const CONTRACT_KEY = 'emzano_contract_id';
+    const PARTIES_KEY = 'emzano_parties';
+
+
+    async function loadContractPreview() {
+      const token = localStorage.getItem(TOKEN_KEY);
+      const contractId = localStorage.getItem(CONTRACT_KEY);
+      const partyIdFromInvite = localStorage.getItem('emzano_party_id');
+
+      if (!token || !contractId) {
+        window.location.href = 'login.html';
+        return;
+      }
+
+      // اگر از لینک دعوت اومده باشه، party_id رو هم بفرست
+      const downloadUrl = partyIdFromInvite
+        ? `/contracts/${contractId}/download?party_id=${encodeURIComponent(partyIdFromInvite)}`
+        : `/contracts/${contractId}/download`;
+
+      const res = await fetch(downloadUrl, {
+        headers: { 'Authorization': 'Bearer ' + token }
+      });
+
+      if (!res.ok) {
+        // اینجا می‌تونی بسته به نیازت هندل خطا رو بهتر کنی
+        console.error('خطا در دریافت فایل قرارداد', res.status);
+        return;
+      }
+
+      const blob = await res.blob();
+      const url = URL.createObjectURL(blob);
+
+      const placeholder = document.getElementById('contractPlaceholder');
+      const pdf = document.getElementById('contractPdf');
+
+      placeholder.classList.add('hidden');
+      pdf.classList.remove('hidden');
+      pdf.src = url;
+    }
+
+    document.addEventListener('DOMContentLoaded', loadContractPreview);
+
+    // مدیریت منوی موبایل
+    document.getElementById('menuBtn').addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+
+    // امضا
+    document.getElementById('signatureFile').addEventListener('change', (e) => {
+      const f = e.target.files?.[0]; 
+      if (!f) return;
+      const url = URL.createObjectURL(f);
+      document.getElementById('signaturePreview').src = url;
+      document.getElementById('signaturePreview').classList.remove('hidden');
+      document.getElementById('signaturePlaceholder').classList.add('hidden');
+    });
+
+    // مهر
+    document.getElementById('stampFile').addEventListener('change', (e) => {
+      const f = e.target.files?.[0]; 
+      if (!f) return;
+      const url = URL.createObjectURL(f);
+      document.getElementById('stampPreview').src = url;
+      document.getElementById('stampPreview').classList.remove('hidden');
+      document.getElementById('stampPlaceholder').classList.add('hidden');
+    });
+
+    // آپلود امضا به بک‌اند
+    async function uploadSignature() {
+      const token = localStorage.getItem(TOKEN_KEY);
+      const contractId = localStorage.getItem(CONTRACT_KEY);
+      const partyIdFromInvite = localStorage.getItem('emzano_party_id');
+      let partyId = null;
+
+      if (!token || !contractId) {
+        window.location.href = 'login.html';
+        return;
+      }
+
+      if (partyIdFromInvite) {
+        partyId = parseInt(partyIdFromInvite, 10);
+      } else {
+        const parties = JSON.parse(localStorage.getItem(PARTIES_KEY) || '[]');
+        if (!parties.length) {
+          alert('اطلاعات طرف قرارداد در دسترس نیست');
+          window.location.href = 'signpage2.html';
+          return;
+        }
+        partyId = parties[0].id;
+      }
+      const file = document.getElementById('signatureFile').files[0];
+      
+      if (!file) {
+        alert('لطفاً تصویر امضا را انتخاب کنید');
+        return;
+      }
+      
+      const fd = new FormData();
+      fd.append('image', file);
+      fd.append('party_id', partyId);
+
+      try {
+        const res = await fetch(`/contracts/${contractId}/signatures`, {
+          method: 'POST',
+          headers: { 'Authorization': 'Bearer ' + token },
+          body: fd
+        });
+
+        if (!res.ok) {
+          const body = await res.json().catch(() => ({}));
+          alert(body.detail || 'خطا در ثبت امضا');
+          return;
+        }
+
+        alert('امضا با موفقیت ثبت شد');
+        await fetch(`/contracts/${contractId}/finalize`, {
+          method: 'POST',
+          headers: { 'Authorization': 'Bearer ' + token }
+        });
+
+        window.location.href = 'signpage5.html';
+      } catch (err) {
+        console.error(err);
+        alert('خطا در ارتباط با سرور');
+      }
+    }
+
+    document.getElementById('uploadSignatureBtn').addEventListener('click', (e) => {
+      e.preventDefault();
+      uploadSignature();
+    });
+  </script>
+</body>
+
+</html>

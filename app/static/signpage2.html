@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>امضانو — مرحله ۲ | افزودن اطلاعات طرفین</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;700;800&display=swap"
+        rel="stylesheet">
+    <style>
+        html,
+        body {
+            font-family: Vazirmatn, system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Arabic", Arial, sans-serif
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-slate-800">
+
+    <!-- هدر برند امضانو -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-gray-200 text-gray-800">
+        <div class="max-w-[1050px] mx-auto px-4 py-3 flex items-center justify-between">
+            <a class="flex items-center gap-2 text-2xl font-extrabold text-emerald-700" href="landing.html">
+                <span class="inline-grid place-items-center w-9 h-9 rounded-lg bg-emerald-700 text-white">و</span>
+                امضانو
+            </a>
+
+            <!-- دسکتاپ ناوبری -->
+            <nav class="hidden md:flex items-center gap-6 text-gray-700">
+                <a href="profile.html" class="hover:text-emerald-700 transition-colors">پروفایل</a>
+                <a href="signpage5.html" class="hover:text-emerald-700 transition-colors">کارتابل</a>
+                <a href="landing.html#guide" class="hover:text-emerald-700 transition-colors">راهنمای استفاده</a>
+                <a href="raviyeGazaee.html" class="hover:text-emerald-700 transition-colors">امضا الکترونیک در قانون و رویه قضایی</a>
+                <a href="about-us.html" class="hover:text-emerald-700 transition-colors">درباره ما</a>
+            </nav>
+
+            <!-- دکمه‌های راست -->
+            <div class="hidden md:flex items-center gap-3">
+                <a href="login.html"
+                    data-auth-btn="desktop"
+                    class="inline-flex items-center gap-2 rounded-xl bg-gray-900 text-white px-4 py-2 text-sm hover:bg-black transition-colors">
+                    👤 ثبت‌نام / ورود
+                </a>
+            </div>
+
+            <!-- موبایل -->
+            <button id="menuBtn"
+                class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg border border-gray-300 hover:bg-gray-100"
+                aria-label="menu">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24"
+                    stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                        d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+
+        <!-- موبایل منو -->
+        <div id="mobileMenu" class="md:hidden hidden border-t border-gray-200">
+            <div class="max-w-[1050px] mx-auto px-4 py-3 grid gap-2 text-gray-700">
+                <a class="py-2 hover:text-emerald-700" href="signpage5.html">کارتابل</a>
+                <a class="py-2 hover:text-emerald-700" href="#">تراکنش‌ها</a>
+                <a class="py-2 hover:text-emerald-700" href="#">قراردادها</a>
+                <a class="py-2 hover:text-emerald-700" href="landing.html#guide">راهنما</a>
+                <a class="py-2 hover:text-emerald-700" href="landing.html#pricing">قیمت‌ها</a>
+                <a class="py-2 hover:text-rose-600" href="login.html" data-auth-btn="mobile">👤 ثبت‌نام / ورود</a>
+            </div>
+        </div>
+    </header>
+    <main class="max-w-[1200px] mx-auto px-4 md:px-6 py-8">
+
+        <!-- استپر (مرحله 2 فعال) -->
+        <section class="relative mb-8 max-w-[980px] mx-auto">
+            <!-- خط خاکستری -->
+            <div class="absolute top-1/2 right-0 w-full h-[2px] bg-gray-300 -translate-y-1/2"></div>
+
+            <div class="relative z-10 grid grid-cols-5 gap-2 sm:gap-4 text-center">
+                <!-- 1 -->
+                <div class="flex flex-col items-center">
+                    <div
+                        class="flex items-center justify-center w-10 h-10 rounded-full bg-emerald-700 text-white font-bold">
+                        ۱</div>
+                    <span class="mt-2 text-[13px] font-medium text-emerald-700">آپلود فایل PDF</span>
+                </div>
+                <!-- 2 -->
+                <div class="flex flex-col items-center">
+                    <div
+                        class="flex items-center justify-center w-10 h-10 rounded-full bg-emerald-700 text-white font-bold">
+                        ۲</div>
+                    <span class="mt-2 text-[13px] font-medium text-emerald-700">اطلاعات طرفین</span>
+                </div>
+                <!-- 3 -->
+                <div class="flex flex-col items-center">
+                    <div
+                        class="flex items-center justify-center w-10 h-10 rounded-full border-2 border-gray-300 text-gray-500 font-bold bg-white">
+                        ۳</div>
+                    <span class="mt-2 text-[13px] text-gray-500">احراز هویت</span>
+                </div>
+                <!-- 4 -->
+                <div class="flex flex-col items-center">
+                    <div
+                        class="flex items-center justify-center w-10 h-10 rounded-full border-2 border-gray-300 text-gray-500 font-bold bg-white">
+                        ۴</div>
+                    <span class="mt-2 text-[13px] text-gray-500">درج امضا</span>
+                </div>
+                <!-- 5 -->
+                <div class="flex flex-col items-center">
+                    <div
+                        class="flex items-center justify-center w-10 h-10 rounded-full border-2 border-gray-300 text-gray-500 font-bold bg-white">
+                        ۵</div>
+                    <span class="mt-2 text-[13px] text-gray-500">دریافت پیامک</span>
+                </div>
+            </div>
+
+            <!-- خط سبز تا وسط مرحله 2 -->
+            <div class="absolute top-1/2 right-0 h-[2px] bg-emerald-700 w-[40%] -translate-y-1/2"></div>
+        </section>
+
+        <!-- تیتر صفحه -->
+        <div class="flex items-center justify-between mb-3">
+            <h1 class="text-xl md:text-2xl font-extrabold">فرآیند امضای الکترونیک — امضانو</h1>
+
+            <!-- راهنما -->
+            <button id="helpBtn"
+                class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-rose-300 text-rose-700 bg-rose-50 hover:bg-rose-100 text-sm">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <circle cx="12" cy="12" r="10" stroke-width="2" />
+                    <path d="M9.09 9a3 3 0 115.82 1c0 2-3 2-3 4" stroke-width="2" />
+                    <circle cx="12" cy="17" r="1" fill="currentColor" />
+                </svg>
+                راهنما
+            </button>
+        </div>
+
+        <!-- کارت اصلی فرم -->
+        <section class="bg-white border rounded-2xl shadow-sm p-5 md:p-7">
+            <p class="mt-6 text-slate-500 text-sm">اطلاعات طرفین قرارداد را وارد نمایید:</p>
+
+            <!-- لیست طرفین -->
+            <div id="partiesWrapper" class="mt-4 space-y-3" aria-live="polite">
+
+                <!-- ردیف الگو -->
+                <div class="party-row grid grid-cols-1 gap-3 items-end
+                    lg:[grid-template-columns:1.1fr_1.8fr_1.5fr_1.4fr_auto]">
+                    <!-- نام -->
+                    <div class="min-w-0">
+                        <label class="block text-sm mb-1 text-slate-600 whitespace-nowrap">نام</label>
+                        <input type="text" placeholder="نام"
+                            class="party-firstname w-full rounded-xl border-gray-300 focus:border-emerald-500 focus:ring-emerald-500">
+                    </div>
+                    <!-- نام خانوادگی -->
+                    <div class="min-w-0">
+                        <label class="block text-sm mb-1 text-slate-600 whitespace-nowrap">نام خانوادگی</label>
+                        <input type="text" placeholder="نام خانوادگی"
+                            class="party-lastname w-full rounded-xl border-gray-300 focus:border-emerald-500 focus:ring-emerald-500">
+                    </div>
+                    <!-- ایمیل -->
+                    <div class="min-w-0">
+                        <label class="block text-sm mb-1 text-slate-600 whitespace-nowrap">ایمیل (اختیاری)</label>
+                        <input type="email" inputmode="email" placeholder="example@email.com"
+                            class="party-email w-full rounded-xl border-gray-300 focus:border-emerald-500 focus:ring-emerald-500 ltr text-left">
+                    </div>
+                    <!-- موبایل -->
+                    <div class="min-w-0">
+                        <label class="block text-sm mb-1 text-slate-600 whitespace-nowrap">تلفن همراه</label>
+                        <input type="tel" inputmode="numeric" placeholder="0912xxxxxxx"
+                            class="party-phone w-full rounded-xl border-gray-300 focus:border-emerald-500 focus:ring-emerald-500 ltr text-left">
+                    </div>
+                    <!-- اکشن‌ها -->
+                    <div class="flex items-end gap-2 justify-start lg:justify-center">
+                        <button type="button"
+                            class="btn-profile w-10 h-10 rounded-xl border border-sky-300 text-sky-700 hover:bg-sky-50 flex items-center justify-center"
+                            title="مخاطبان">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path stroke-width="2"
+                                    d="M16 11c1.657 0 3-1.79 3-4s-1.343-4-3-4-3 1.79-3 4 1.343 4 3 4zM4 20a8 8 0 1116 0" />
+                            </svg>
+                        </button>
+                        <button type="button"
+                            class="btn-add w-10 h-10 rounded-xl border border-emerald-300 text-emerald-700 hover:bg-emerald-50 flex items-center justify-center"
+                            title="افزودن سطر">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path stroke-width="2" d="M12 5v14M5 12h14" />
+                            </svg>
+                        </button>
+                        <button type="button"
+                            class="btn-del w-10 h-10 rounded-xl border border-rose-300 text-rose-700 hover:bg-rose-50 flex items-center justify-center"
+                            title="حذف سطر" disabled>
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path stroke-width="2" d="M5 12h14" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-7">
+                <button id="savePartiesBtn"
+                    class="px-10 py-2.5 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold">ثبت و ادامه</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- پنل راهنمای امضانو -->
+    <aside id="helpPanel"
+        class="fixed top-20 bottom-4 right-4 w-[min(420px,calc(100%-2rem))] translate-x-[120%] bg-white border rounded-2xl shadow-2xl p-5 md:p-6 transition will-change-transform z-40 overflow-y-auto">
+        <div class="flex items-center justify-between mb-3">
+            <div class="flex items-center gap-2 text-rose-700">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <circle cx="12" cy="12" r="10" stroke-width="2" />
+                    <path d="M9.09 9a3 3 0 115.82 1c0 2-3 2-3 4" stroke-width="2" />
+                    <circle cx="12" cy="17" r="1" fill="currentColor" />
+                </svg>
+                <h3 class="font-bold">راهنمای مرحله ۲ — امضانو</h3>
+            </div>
+            <button id="helpClose" class="w-9 h-9 rounded-xl border hover:bg-gray-50 flex items-center justify-center"
+                title="بستن">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path stroke-width="2" d="M6 6l12 12M18 6L6 18" />
+                </svg>
+            </button>
+        </div>
+        <ol class="list-decimal pr-5 space-y-3 text-sm leading-7 text-slate-700">
+            <li>برای هر طرف، نام، نام‌خانوادگی، ایمیل (اختیاری) و شماره موبایل را تکمیل کنید.</li>
+            <li>با دکمۀ افزودن، سطر جدید اضافه کنید؛ با دکمۀ حذف، سطر را بردارید.</li>
+            <li>پس از تکمیل، روی <strong>ثبت و ادامه</strong> بزنید.</li>
+        </ol>
+    </aside>
+
+    <!-- اسکریپت‌های تعامل -->
+    <script>
+        const TOKEN_KEY = 'emzano_token';
+        const CONTRACT_KEY = 'emzano_contract_id';
+        const PARTIES_KEY = 'emzano_parties';
+
+        // کنترل ردیف‌ها
+        const MAX_ROWS = 10;
+        function updateDeleteButtons() {
+        const rows = wrapper.querySelectorAll('.party-row');
+        const canRemove = rows.length > 1;
+
+        rows.forEach(row => {
+            const del = row.querySelector('.btn-del');
+            del.disabled = !canRemove;
+            del.classList.toggle('opacity-50', del.disabled);
+            del.classList.toggle('cursor-not-allowed', del.disabled);
+        });
+        }
+
+        function wireRow(row) {
+            row.querySelector('.btn-add').addEventListener('click', () => {
+                if (wrapper.querySelectorAll('.party-row').length >= MAX_ROWS) return;
+                const clone = row.cloneNode(true);
+                clone.querySelectorAll('input').forEach(i => i.value = '');
+                wrapper.appendChild(clone);
+                wireRow(clone);
+                updateDeleteButtons();
+            });
+            row.querySelector('.btn-del').addEventListener('click', () => {
+                const rows = wrapper.querySelectorAll('.party-row');
+                if (rows.length > 1) { row.remove(); updateDeleteButtons(); }
+            });
+        }
+
+        const wrapper = document.getElementById('partiesWrapper');
+        wireRow(wrapper.querySelector('.party-row'));
+        updateDeleteButtons();
+
+        // پنل راهنما
+        const helpBtn = document.getElementById('helpBtn');
+        const helpPanel = document.getElementById('helpPanel');
+        const helpClose = document.getElementById('helpClose');
+        function openHelp() { helpPanel.style.transform = 'translateX(0)'; }
+        function closeHelp() { helpPanel.style.transform = 'translateX(120%)'; }
+        helpBtn.addEventListener('click', openHelp);
+        helpClose.addEventListener('click', closeHelp);
+
+        // مدیریت منوی موبایل
+        document.getElementById('menuBtn').addEventListener('click', () => {
+            document.getElementById('mobileMenu').classList.toggle('hidden');
+        });
+
+        // اتصال به بک‌اند برای ذخیره طرفین
+        async function saveParties() {
+            const token = localStorage.getItem(TOKEN_KEY);
+            const contractId = localStorage.getItem(CONTRACT_KEY);
+            if (!token || !contractId) {
+                window.location.href = 'login.html';
+                return;
+            }
+
+            const rows = document.querySelectorAll('.party-row');
+            const parties = [];
+            const phoneRegex = /^09\d{9}$/;
+
+            rows.forEach((row, index) => {
+                const first_name = row.querySelector('.party-firstname').value.trim();
+                const last_name = row.querySelector('.party-lastname').value.trim();
+                const email = row.querySelector('.party-email').value.trim() || null;
+                const phone = row.querySelector('.party-phone').value.trim();
+
+                if (!first_name && !last_name && !phone && !email) {
+                    // ردیف کاملاً خالی؛ نادیده بگیر
+                    return;
+                }
+
+                if (!first_name || !last_name || !phone) {
+                    alert(`لطفاً نام، نام‌خانوادگی و موبایل طرف ${index + 1} را کامل وارد کنید.`);
+                    return;
+                }
+
+                if (!phoneRegex.test(phone)) {
+                    alert(`شماره موبایل طرف ${index + 1} باید با 09 شروع شود و 11 رقم (انگلیسی) باشد.`);
+                    return;
+                }
+
+                parties.push({ first_name, last_name, email, phone });
+            });
+
+
+            if (parties.length === 0) {
+                alert('حداقل یک طرف قرارداد لازم است');
+                return;
+            }
+
+            const res = await fetch(`/contracts/${contractId}/parties`, {
+                method: 'POST',
+                headers: {
+                    'Authorization': 'Bearer ' + token,
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({ parties })
+            });
+
+            if (!res.ok) {
+                const data = await res.json().catch(() => ({}));
+                alert(data.detail || 'خطا در ثبت طرفین');
+                return;
+            }
+
+            const data = await res.json();
+            localStorage.setItem(PARTIES_KEY, JSON.stringify(data)); // لیست parties با id
+            window.location.href = 'signpage3.html';
+        }
+
+        document.getElementById('savePartiesBtn').addEventListener('click', (e) => {
+            e.preventDefault();
+            saveParties();
+        });
+    </script>
+</body>
+
+</html>

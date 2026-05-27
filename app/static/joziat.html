@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>امضانو | اطلاعات طرفین امضا</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Vazirmatn', 'ui-sans-serif', 'system-ui'] },
+          colors: {
+            brand: {
+              teal: '#1fb18a',
+              dark: '#143d3a',
+              ink: '#0b2a27'
+            }
+          },
+          boxShadow: {
+            sm2: '0 1px 1px rgb(0 0 0 / 0.04)'
+          }
+        }
+      }
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;800&display=swap" rel="stylesheet" />
+  <style>
+    html, body { overflow-x: hidden; }
+    .table-fixed-cols th, .table-fixed-cols td { white-space: nowrap; }
+  </style>
+</head>
+
+<body class="font-sans text-gray-800 bg-gray-50">
+  <!-- Header / Navbar  -->
+   <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-gray-200 text-gray-800">
+    <div class="max-w-[1050px] mx-auto px-4 py-3 flex items-center justify-between">
+      <a class="flex items-center gap-2 text-2xl font-extrabold text-emerald-700" href="landing.html">
+        <span class="inline-grid place-items-center w-9 h-9 rounded-lg bg-emerald-700 text-white">و</span>
+        امضانو
+      </a>
+
+      <!-- دسکتاپ ناوبری -->
+      <nav class="hidden md:flex items-center gap-6 text-gray-700">
+        <a href="profile.html" class="hover:text-emerald-700 transition-colors">پروفایل</a>
+        <a href="signpage5.html" class="hover:text-emerald-700 transition-colors">کارتابل</a>
+        <a href="landing.html#guide" class="hover:text-emerald-700 transition-colors">راهنمای استفاده</a>
+        <a href="raviyeGazaee.html" class="hover:text-emerald-700 transition-colors">امضا الکترونیک در قانون و رویه قضایی</a>
+        <a href="about-us.html" class="hover:text-emerald-700 transition-colors">درباره ما</a>
+      </nav>
+
+      <!-- دکمه‌های راست -->
+      <div class="hidden md:flex items-center gap-3">
+        <a href="login.html"
+          data-auth-btn="desktop"
+          class="inline-flex items-center gap-2 rounded-xl bg-gray-900 text-white px-4 py-2 text-sm hover:bg-black transition-colors">
+          👤 ثبت‌نام / ورود
+        </a>
+      </div>
+
+      <!-- موبایل -->
+      <button id="menuBtn"
+        class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg border border-gray-300 hover:bg-gray-100"
+        aria-label="menu">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- موبایل منو -->
+    <div id="mobileMenu" class="md:hidden hidden border-t border-gray-200">
+      <div class="max-w-[1050px] mx-auto px-4 py-3 grid gap-2 text-gray-700">
+        <a class="py-2 hover:text-emerald-700" href="signpage5.html">کارتابل</a>
+        <a class="py-2 hover:text-emerald-700" href="#">تراکنش‌ها</a>
+        <a class="py-2 hover:text-emerald-700" href="#">قراردادها</a>
+        <a class="py-2 hover:text-emerald-700" href="landing.html#guide">راهنما</a>
+        <a class="py-2 hover:text-emerald-700" href="landing.html#pricing">قیمت‌ها</a>
+        <a class="py-2 hover:text-rose-600" href="login.html" data-auth-btn="mobile">👤 ثبت‌نام / ورود</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="relative">
+    <!-- Mobile sheet -->
+    <div id="mobileSheet" class="fixed inset-0 z-40 hidden">
+      <div class="absolute inset-0 bg-black/30" id="overlay"></div>
+      <aside class="absolute right-0 top-0 h-full w-72 bg-brand-dark text-white p-5 space-y-4 shadow-xl">
+        <div class="flex items-center justify-between mb-6">
+          <div class="flex items-center gap-2 text-xl font-extrabold">
+            <span class="inline-grid place-items-center w-9 h-9 rounded-lg bg-brand-teal text-white">و</span>
+            امضانو
+          </div>
+          <button id="closeSheet" class="p-2 rounded-lg bg-white/10 hover:bg-white/20">✕</button>
+        </div>
+        <nav class="space-y-2 text-gray-100">
+          <a class="flex items-center justify-between px-3 py-2 rounded-lg hover:bg-white/10" href="signpage1.html">امضای قرارداد جدید <span class="text-brand-teal">▻</span></a>
+          <a class="flex items-center justify-between px-3 py-2 rounded-lg hover:bg-white/10" href="signpage5.html">کارتابل قراردادها</a>
+          <a class="flex items-center justify-between px-3 py-2 rounded-lg hover:bg-white/10" href="profile.html">پروفایل</a>
+          <a class="flex items-center justify-between px-3 py-2 rounded-lg hover:bg-white/10" href="login.html">خروج</a>
+        </nav>
+      </aside>
+    </div>
+  </div>
+
+  <!-- Layout -->
+  <main class="max-w-\[1050px\] mx-auto px-4 md:px-6 lg:px-8 grid grid-cols-12 gap-6 mt-4">
+    <!-- Sidebar (Desktop) -->
+    <aside class="hidden lg:block col-span-3 xl:col-span-2">
+      <div class="sticky top-[76px] h-[calc(100vh-84px)] bg-brand-dark rounded-2xl text-gray-100 p-6">
+        <div class="flex items-center gap-3 text-2xl font-extrabold mb-6">
+          <span class="inline-grid place-items-center w-10 h-10 rounded-lg bg-brand-teal text-white">و</span>
+          امضانو
+        </div>
+        <nav class="space-y-2">
+          <a class="flex items-center justify-between w-full px-4 py-3 rounded-xl hover:bg-white/10 transition"
+            href="signpage1.html">
+            <span class="text-sm">امضای قرارداد جدید</span><span class="text-xl">✍️</span>
+          </a>
+          <a class="flex items-center justify-between w-full px-4 py-3 rounded-xl bg-white/10" href="signpage5.html">
+            <span class="text-sm">کارتابل قراردادها</span><span class="text-xl">📄</span>
+          </a>
+
+          <a class="flex items-center justify-between w-full px-4 py-3 rounded-xl hover:bg-white/10 transition"
+            href="profile.html">
+            <span class="text-sm">پروفایل</span><span class="text-xl">👤</span>
+          </a>
+          <a class="flex items-center justify-between w-full px-4 py-3 rounded-xl hover:bg-red-500/20 transition"
+            href="login.html" id="desktopLogout">
+            <span class="text-sm">خروج</span><span class="text-xl">🚪</span>
+          </a>
+        </nav>
+      </div>
+    </aside>
+
+    <!-- Content -->
+    <section class="col-span-12 lg:col-span-9 xl:col-span-10">
+      <!-- Title -->
+      <div class="mt-5 mb-3">
+        <h1 class="text-2xl font-extrabold text-brand-ink">اطلاعات طرفین امضا</h1>
+        <div class="text-sm text-gray-500 mt-1">مسیر: پنل کاربری / اطلاعات طرفین امضا</div>
+      </div>
+
+      <!-- Summary cards  -->
+      <div class="bg-white border border-gray-200 rounded-xl overflow-hidden">
+        <div class="grid grid-cols-1 md:grid-cols-6 divide-y md:divide-y-0 md:divide-x divide-gray-200">
+          <!-- دانلود قرارداد -->
+          <div class="p-5 flex items-center justify-center md:justify-start">
+            <button id="downloadContract" class="inline-flex items-center gap-2 rounded-lg px-4 py-2 text-white bg-brand-teal hover:bg-teal-700">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor"><path d="M12 3a1 1 0 011 1v8.586l2.293-2.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4A1 1 0 019.707 10.3L12 12.586V4a1 1 0 011-1z"/><path d="M5 20a1 1 0 100 2h14a1 1 0 100-2H5z"/></svg>
+              دانلود قرارداد
+            </button>
+          </div>
+          <!-- آپلود توسط -->
+          <div class="p-5">
+            <div class="text-sm text-gray-500 mb-1">آپلود توسط</div>
+            <div class="font-bold text-gray-800" id="contractOwner">—</div>
+          </div>
+          <!-- تعداد صفحات
+          <div class="p-5">
+            <div class="text-sm text-gray-500 mb-1">تعداد صفحات</div>
+            <div class="font-bold text-gray-800" id="pageCount">—</div>
+          </div> -->
+          <!-- تاریخ بارگذاری -->
+          <div class="p-5">
+            <div class="text-sm text-gray-500 mb-1">تاریخ بارگذاری</div>
+            <div class="font-bold text-gray-800" id="uploadDate">—</div>
+          </div>
+          <!-- کد پیگیری -->
+          <div class="p-5">
+            <div class="text-sm text-gray-500 mb-1">کد پیگیری</div>
+            <div class="font-bold tracking-wider text-gray-800" id="trackingCode">—</div>
+          </div>
+          <!-- عنوان قرارداد -->
+          <div class="p-5">
+            <div class="text-sm text-gray-500 mb-1">عنوان قرارداد</div>
+            <div class="font-bold text-gray-800" id="contractTitle">—</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Parties table  -->
+      <div class="mt-6">
+        <div class="bg-white border border-gray-200 rounded-t-xl">
+          <div class="px-4 py-3 border-b rounded-t-xl bg-gray-50 font-bold">اطلاعات طرفین امضا</div>
+          <div class="overflow-x-auto">
+            <table class="min-w-full table-fixed-cols">
+              <thead>
+                <tr class="bg-brand-dark text-white text-sm">
+                  <th class="px-4 py-3 text-right font-bold">نام و نام‌خانوادگی</th>
+                  <th class="px-4 py-3 text-right font-bold">IP</th>
+                  <th class="px-4 py-3 text-right font-bold">کد ملی</th>
+                  <th class="px-4 py-3 text-right font-bold">نام پدر</th>
+                  <th class="px-4 py-3 text-right font-bold">تاریخ تولد</th>
+                  <th class="px-4 py-3 text-right font-bold">شماره همراه</th>
+                  <th class="px-4 py-3 text-right font-bold">تاریخ احراز هویت</th>
+                  <th class="px-4 py-3 text-right font-bold">تاریخ امضا</th>
+                  <th class="px-4 py-3 text-right font-bold">وضعیت</th>
+                </tr>
+              </thead>
+              <tbody class="text-sm" id="partiesTableBody">
+                <!-- توسط JS پر می‌شود -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- اسکریپت اتصال به بک‌اند -->
+  <script>
+    const TOKEN_KEY = 'emzano_token';
+    const CONTRACT_KEY = 'emzano_contract_id';
+
+    // مدیریت منوی موبایل
+    document.getElementById('menuBtn').addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+
+    // خروج
+    document.getElementById('desktopLogout').addEventListener('click', (e) => {
+      e.preventDefault();
+      localStorage.removeItem(TOKEN_KEY);
+      localStorage.removeItem(CONTRACT_KEY);
+      localStorage.removeItem('emzano_parties');
+      window.location.href = 'login.html';
+    });
+
+    // بارگذاری اطلاعات قرارداد و طرفین
+    async function loadContractDetails() {
+      const token = localStorage.getItem(TOKEN_KEY);
+      const contractId = localStorage.getItem(CONTRACT_KEY);
+      
+      if (!token || !contractId) {
+        window.location.href = 'login.html';
+        return;
+      }
+
+      try {
+        // بارگذاری اطلاعات قرارداد
+        const contractRes = await fetch(`/contracts/${contractId}`, {
+          headers: {
+            'Authorization': 'Bearer ' + token
+          }
+        });
+
+        if (!contractRes.ok) {
+          throw new Error('خطا در دریافت اطلاعات قرارداد');
+        }
+
+        const contract = await contractRes.json();
+        displayContractInfo(contract);
+
+        // بارگذاری وضعیت احراز هویت
+        const identityRes = await fetch(`/contracts/${contractId}/identity/status`, {
+          headers: {
+            'Authorization': 'Bearer ' + token
+          }
+        });
+
+        if (identityRes.ok) {
+          const identityData = await identityRes.json();
+          displayPartiesInfo(identityData.parties || []);
+        }
+
+      } catch (error) {
+        console.error('Error loading contract details:', error);
+        document.getElementById('partiesTableBody').innerHTML = `
+          <tr>
+            <td colspan="9" class="px-4 py-3 text-center text-gray-500">خطا در بارگذاری اطلاعات</td>
+          </tr>
+        `;
+      }
+    }
+
+    // نمایش اطلاعات قرارداد
+    function displayContractInfo(contract) {
+      document.getElementById('contractOwner').textContent = contract.owner_name || '—';
+      document.getElementById('uploadDate').textContent = formatDate(contract.created_at);
+      document.getElementById('trackingCode').textContent = contract.tracking_code || '—';
+      document.getElementById('contractTitle').textContent = contract.title || '—';
+    }
+
+    // نمایش اطلاعات طرفین
+    function displayPartiesInfo(parties) {
+      const tbody = document.getElementById('partiesTableBody');
+      
+      if (parties.length === 0) {
+        tbody.innerHTML = `
+          <tr>
+            <td colspan="9" class="px-4 py-3 text-center text-gray-500">هیچ طرفی برای این قرارداد ثبت نشده است</td>
+          </tr>
+        `;
+        return;
+      }
+
+      tbody.innerHTML = parties.map(party => `
+        <tr class="border-b">
+          <td class="px-4 py-3">${party.first_name || ''} ${party.last_name || ''}</td>
+          <td class="px-4 py-3">${party.ip_address || '—'}</td>
+          <td class="px-4 py-3">${party.national_id || '—'}</td>
+          <td class="px-4 py-3">${party.father_name || '—'}</td>
+          <td class="px-4 py-3">${formatDate(party.birth_date)}</td>
+          <td class="px-4 py-3">${party.phone || '—'}</td>
+          <td class="px-4 py-3">${formatDate(party.identity_verified_at)}</td>
+          <td class="px-4 py-3">${formatDate(party.signed_at)}</td>
+          <td class="px-4 py-3">
+            <span class="inline-flex items-center gap-2">
+              <span class="${getStatusColor(party.status)}">${getStatusText(party.status)}</span>
+              ${party.status === 'pending' ? `
+                <button class="px-3 py-1 border rounded-lg text-xs hover:bg-gray-50"
+                        onclick="resendSms('${party.id}')">
+                  ارسال مجدد پیامک
+                </button>
+              ` : ''}
+            </span>
+          </td>
+        </tr>
+      `).join('');
+    }
+
+    // ارسال مجدد پیامک
+    async function resendSms(partyId) {
+      const token = localStorage.getItem(TOKEN_KEY);
+      if (!token) return;
+      
+      try {
+        const res = await fetch(`/notifications/resend/${partyId}`, {
+          method: 'POST',
+          headers: { 'Authorization': 'Bearer ' + token }
+        });
+        
+        if (!res.ok) {
+          alert('خطا در ارسال مجدد پیامک');
+        } else {
+          alert('پیامک مجدد ارسال شد');
+        }
+      } catch (error) {
+        console.error('Error resending SMS:', error);
+        alert('خطا در ارسال مجدد پیامک');
+      }
+    }
+
+    // دانلود قرارداد
+    document.getElementById('downloadContract').addEventListener('click', async () => {
+      const token = localStorage.getItem(TOKEN_KEY);
+      const contractId = localStorage.getItem(CONTRACT_KEY);
+      
+      if (!token || !contractId) return;
+
+      try {
+        const res = await fetch(`/contracts/${contractId}/download`, {
+          headers: {
+            'Authorization': 'Bearer ' + token
+          }
+        });
+
+        if (res.ok) {
+          const blob = await res.blob();
+          const url = window.URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = `قرارداد-${contractId}.pdf`;
+          document.body.appendChild(a);
+          a.click();
+          window.URL.revokeObjectURL(url);
+          document.body.removeChild(a);
+        } else {
+          alert('خطا در دانلود قرارداد');
+        }
+      } catch (error) {
+        console.error('Error downloading contract:', error);
+        alert('خطا در دانلود قرارداد');
+      }
+    });
+
+    // توابع کمکی
+    function formatDate(dateString) {
+      if (!dateString) return '—';
+
+      const d = new Date(dateString);
+
+      // اگر تاریخ قابل تبدیل نبود (مثل "۱۴۰۲/۱۱/۰۷" شمسی)، همون رشته رو برگردون
+      if (isNaN(d.getTime())) {
+        return dateString;
+      }
+
+      // برای تاریخ‌های ISO مثل created_at / identity_verified_at
+      return d.toLocaleDateString('fa-IR');
+    }
+
+
+    function getStatusColor(status) {
+      switch (status) {
+        case 'pending': return 'text-orange-500';
+        case 'verified': return 'text-blue-500';
+        case 'signed': return 'text-emerald-600';
+        case 'completed': return 'text-emerald-600';
+        default: return 'text-gray-600';
+      }
+    }
+
+    function getStatusText(status) {
+      switch (status) {
+        case 'pending': return 'در انتظار تکمیل';
+        case 'verified': return 'تأیید شده';
+        case 'signed': return 'امضا شده';
+        case 'completed': return 'تکمیل';
+        default: return '—';
+      }
+    }
+
+    // بارگذاری اولیه
+    document.addEventListener('DOMContentLoaded', loadContractDetails);
+  </script>
+</body>
+
+</html>
